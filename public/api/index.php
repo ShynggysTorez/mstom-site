@@ -248,7 +248,7 @@ try {
                     set_setting($k, $v);
                 }
             }
-            json_out(['settings' => array_intersect_key(settings(), DEFAULT_SETTINGS)]);
+            json_out(['settings' => array_merge(array_intersect_key(settings(), DEFAULT_SETTINGS), array_intersect_key(public_settings(), DEFAULT_SETTINGS))]);
 
         case 'orders':
             need_admin();

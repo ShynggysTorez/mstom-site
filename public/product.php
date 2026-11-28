@@ -2,7 +2,7 @@
 declare(strict_types=1);
 require __DIR__ . '/inc/util.php';
 
-// Отдельная страница товара: её находят Google и Яндекс, ей можно поделиться ссылкой.
+// Отдельная страница товара: ее находят Google и Яндекс, ей можно поделиться ссылкой.
 $id = (int)($_GET['id'] ?? 0);
 $st = db()->prepare('SELECT * FROM products WHERE id = ? AND active = 1');
 $st->execute([$id]);
@@ -53,7 +53,7 @@ header('Content-Type: text/html; charset=utf-8');
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title><?= e($name) ?> — купить в Астане | MSTOM</title>
+<title><?= e($name) ?> - купить в Астане | MSTOM</title>
 <meta name="description" content="<?= e(mb_substr(($desc ?: $name) . '. ' . $priceTxt . '. Доставка по Казахстану.', 0, 160)) ?>">
 <link rel="canonical" href="<?= e("$url/p/$id") ?>">
 <meta property="og:type" content="product">

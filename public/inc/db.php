@@ -8,7 +8,7 @@ function cfg(): array
         $f = __DIR__ . '/config.php';
         if (!is_file($f)) {
             http_response_code(503);
-            exit('Сайт ещё не настроен: нет файла inc/config.php');
+            exit('Сайт еще не настроен: нет файла inc/config.php');
         }
         $c = require $f;
     }
@@ -104,9 +104,9 @@ const DEFAULT_SETTINGS = [
     'from'        => '09:00',
     'to'          => '18:00',
     'free_from'   => '20000',
-    'away_ru'     => 'Здравствуйте! Спасибо за заказ. Сейчас нерабочее время — менеджер свяжется с вами в рабочее время.',
-    'away_kz'     => 'Сәлеметсіз бе! Тапсырысыңызға рахмет. Қазір жұмыс уақыты емес — менеджер жұмыс уақытында сізбен хабарласады.',
-    'away_en'     => 'Hello! Thank you for your order. We are closed right now; our manager will contact you during working hours.',
+    'away_ru'     => 'Здравствуйте! Сейчас нерабочее время. Напишите нам, и менеджер ответит в рабочее время.',
+    'away_kz'     => 'Сәлеметсіз бе! Қазір жұмыс уақыты емес. Бізге жазыңыз, менеджер жұмыс уақытында жауап береді.',
+    'away_en'     => 'Hello! We are closed right now. Leave us a message and our manager will reply during working hours.',
     'company'     => 'ТОО «M Stom trade company»',
 ];
 

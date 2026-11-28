@@ -13,7 +13,7 @@ $phones = array_values(array_filter(array_map('trim', explode(',', $set['phones'
 $ld = [
     '@context' => 'https://schema.org',
     '@type' => 'Store',
-    'name' => 'MSTOM — стоматологический магазин',
+    'name' => 'MSTOM - стоматологический магазин',
     'url' => $url . '/',
     'image' => $url . '/assets/logo-mark.svg',
     'telephone' => $phones[0] ?? '',
@@ -26,14 +26,14 @@ header('Content-Type: text/html; charset=utf-8');
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MSTOM — стоматологические материалы и инструменты в Астане</title>
-<meta name="description" content="Стоматологический магазин MSTOM в Астане: <?= count($rows) ?> позиций — материалы, инструменты, оборудование и расходники. Доставка по Казахстану, заказ в WhatsApp.">
+<title>MSTOM - стоматологические материалы и инструменты в Астане</title>
+<meta name="description" content="Стоматологический магазин MSTOM в Астане: <?= count($rows) ?> позиций - материалы, инструменты, оборудование и расходники. Доставка по Казахстану, заказ в WhatsApp.">
 <link rel="canonical" href="<?= e($url) ?>/">
 <link rel="alternate" hreflang="ru" href="<?= e($url) ?>/?lang=ru">
 <link rel="alternate" hreflang="kk" href="<?= e($url) ?>/?lang=kz">
 <link rel="alternate" hreflang="en" href="<?= e($url) ?>/?lang=en">
 <meta property="og:type" content="website">
-<meta property="og:title" content="MSTOM — стоматологический магазин">
+<meta property="og:title" content="MSTOM - стоматологический магазин">
 <meta property="og:description" content="Материалы, инструменты и оборудование для стоматологов. Доставка по Казахстану.">
 <meta property="og:url" content="<?= e($url) ?>/">
 <meta name="theme-color" content="#1b2f6b">
@@ -59,7 +59,7 @@ header('Content-Type: text/html; charset=utf-8');
 <section class="hero"><div class="wrap">
  <div>
   <h1>Стоматологические материалы и инструменты в Астане</h1>
-  <p class="lead">Более 750 позиций: терапия, эндодонтия, хирургия, ортопедия, расходники. Доставка по всему Казахстану. Соберите корзину — заказ уйдёт менеджеру в WhatsApp одним сообщением.</p>
+  <p class="lead">Более 750 позиций: терапия, эндодонтия, хирургия, ортопедия, расходники. Доставка по всему Казахстану. Соберите корзину - заказ уйдет менеджеру в WhatsApp одним сообщением.</p>
   <div class="perks"><span class="perk">Доставка по городу за день</span><span class="perk">Бесплатно от 20 000 ₸</span><span class="perk">Протоколы лечения</span><span class="perk">Подбор по VITA</span><span class="perk" id="pnew"></span></div>
  </div>
  <div class="scene">
@@ -133,10 +133,10 @@ header('Content-Type: text/html; charset=utf-8');
  <h2>Инструменты для врача и клиники</h2>
  <p class="note" style="margin:0">Собирайте заказ так, как вы работаете: по протоколу, оттенку, размеру файла или по загрузке кабинета.</p>
  <div class="ttabs" id="ttabs">
-  <button class="tt on" data-tool="proto"><b>Протоколы лечения</b><span>Всё для процедуры одной кнопкой</span></button>
+  <button class="tt on" data-tool="proto"><b>Протоколы лечения</b><span>Все для процедуры одной кнопкой</span></button>
   <button class="tt" data-tool="vita"><b>Подбор по шкале VITA</b><span>Композиты нужного оттенка</span></button>
   <button class="tt" data-tool="iso"><b>Эндо-файлы по ISO</b><span>Цветовая кодировка размеров</span></button>
-  <button class="tt" data-tool="calc"><b>Расходники на месяц</b><span>Расчёт по креслам и приёмам</span></button>
+  <button class="tt" data-tool="calc"><b>Расходники на месяц</b><span>Расчет по креслам и приемам</span></button>
  </div>
  <div class="tpanel" id="tpanel"></div>
 </div></section>
@@ -150,7 +150,7 @@ header('Content-Type: text/html; charset=utf-8');
   <span class="cnt" id="cnt"></span>
  </div>
  <div class="grid" id="grid"></div>
- <button class="more" id="more">Показать ещё</button>
+ <button class="more" id="more">Показать еще</button>
 </div>
 </main>
 
@@ -158,7 +158,7 @@ header('Content-Type: text/html; charset=utf-8');
 <footer><div class="wrap">
  <div><b>ТОО «M Stom trade company»</b>Стоматологические материалы, инструменты и оборудование. Астана.</div>
  <div><b>Контакты</b><span id="fph"></span><br>Instagram: <a id="figl" href="#">@mstom.astana</a></div>
- <div><b>Доставка и оплата</b>Бесплатная доставка от 20 000 ₸ по городу. Оплата Kaspi, переводом или по счёту для клиник.</div>
+ <div><b>Доставка и оплата</b>Бесплатная доставка от 20 000 ₸ по городу. Оплата Kaspi, переводом или по счету для клиник.</div>
  <div><b>Для сотрудников</b><a href="/admin/" rel="nofollow">Войти в админку</a></div>
 </div></footer>
 

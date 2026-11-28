@@ -96,7 +96,17 @@ function public_settings(): array
 {
     $s = settings();
     $keys = ['wa', 'ig', 'phones', 'days', 'from', 'to', 'free_from', 'away_ru', 'away_kz', 'away_en', 'company'];
-    return array_intersect_key($s, array_flip($keys));
+    $out = array_intersect_key($s, array_flip($keys));
+    // Старые тексты автоответа из первой версии заменяем на новые
+    $legacy = [
+        'away_ru' => 'Здравствуйте! Спасибо за заказ.',
+        'away_kz' => 'Сәлеметсіз бе! Тапсырысыңызға рахмет.',
+        'away_en' => 'Hello! Thank you for your order.',
+    ];
+    foreach ($legacy as $k => $prefix) {
+        if (isset($out[$k]) && str_starts_with((string)$out[$k], $prefix)) $out[$k] = DEFAULT_SETTINGS[$k];
+    }
+    return $out;
 }
 
 function asset(string $path): string

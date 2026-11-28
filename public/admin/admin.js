@@ -3,7 +3,7 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('on'), 2200); };
-const fmt = n => n == null ? '—' : Number(n).toLocaleString('ru-RU');
+const fmt = n => n == null ? '-' : Number(n).toLocaleString('ru-RU');
 let CSRF = (window.ADM || {}).csrf;
 
 async function api(a, data, isForm) {
@@ -99,9 +99,9 @@ if (CSRF) {
       <div class="edpic"><span class="thumb" id="edImg">${cur.img ? `<img src="${esc(cur.img)}" alt="">` : ICO}</span>
         <div><label class="add" style="display:inline-grid;place-items:center;padding:0 16px;height:44px;cursor:pointer;color:#fff">${cur.img ? 'Заменить фото' : 'Добавить фото'}<input type="file" accept="image/*" id="edFile" hidden></label>
         <p class="note">${id ? 'Фото сжимается автоматически.' : 'Фото можно добавить после первого сохранения.'}</p></div></div>
-      <label for="e_ru">Название — русский *</label><input id="e_ru" name="name_ru" value="${esc(cur.name_ru)}" required>
-      <div class="row2"><div><label for="e_kz">Атауы — қазақша</label><input id="e_kz" name="name_kz" value="${esc(cur.name_kz)}"></div>
-      <div><label for="e_en">Name — English</label><input id="e_en" name="name_en" value="${esc(cur.name_en)}"></div></div>
+      <label for="e_ru">Название - русский *</label><input id="e_ru" name="name_ru" value="${esc(cur.name_ru)}" required>
+      <div class="row2"><div><label for="e_kz">Атауы - қазақша</label><input id="e_kz" name="name_kz" value="${esc(cur.name_kz)}"></div>
+      <div><label for="e_en">Name - English</label><input id="e_en" name="name_en" value="${esc(cur.name_en)}"></div></div>
       <div class="row3"><div><label for="e_cat">Раздел</label><select id="e_cat" name="cat">${opt}</select></div>
       <div><label for="e_price">Цена, ₸</label><input id="e_price" name="price" inputmode="numeric" value="${cur.price ?? ''}" placeholder="по запросу"></div>
       <div><label for="e_stock">Остаток</label><input id="e_stock" name="stock" inputmode="numeric" value="${cur.stock ?? 0}"></div></div>
@@ -109,9 +109,9 @@ if (CSRF) {
       <div class="chk"><label><input type="checkbox" name="is_new"${cur.is_new ? ' checked' : ''}> Новинка</label>
       <label><input type="checkbox" name="is_hit"${cur.is_hit ? ' checked' : ''}> Хит</label>
       <label><input type="checkbox" name="active"${cur.active ? ' checked' : ''}> Показывать на сайте</label></div>
-      <label for="d_ru">Описание — русский</label><textarea id="d_ru" name="desc_ru">${esc(cur.desc_ru)}</textarea>
-      <label for="d_kz">Сипаттама — қазақша</label><textarea id="d_kz" name="desc_kz">${esc(cur.desc_kz)}</textarea>
-      <label for="d_en">Description — English</label><textarea id="d_en" name="desc_en">${esc(cur.desc_en)}</textarea>`;
+      <label for="d_ru">Описание - русский</label><textarea id="d_ru" name="desc_ru">${esc(cur.desc_ru)}</textarea>
+      <label for="d_kz">Сипаттама - қазақша</label><textarea id="d_kz" name="desc_kz">${esc(cur.desc_kz)}</textarea>
+      <label for="d_en">Description - English</label><textarea id="d_en" name="desc_en">${esc(cur.desc_en)}</textarea>`;
     $('#ed').classList.add('open');
   }
   $('#addNew').onclick = () => openEd(0);
@@ -125,15 +125,15 @@ if (CSRF) {
     if (!d.name_ru.trim()) { toast('Укажите название на русском'); return; }
     try {
       const j = await api('product_save', d);
-      toast('Товар сохранён');
+      toast('Товар сохранен');
       const isNew = !cur.id;
       await loadProducts();
       if (isNew) openEd(j.id); else $('#ed').classList.remove('open');
     } catch (err) { toast(err.message); }
   };
   $('#edDel').onclick = async () => {
-    if (!cur.id || !confirm('Удалить товар «' + cur.name_ru + '» навсегда? Это нельзя отменить. Если нужно просто убрать с сайта — снимите галочку «Показывать на сайте».')) return;
-    try { await api('product_delete', { id: cur.id }); toast('Товар удалён'); $('#ed').classList.remove('open'); loadProducts(); } catch (err) { toast(err.message); }
+    if (!cur.id || !confirm('Удалить товар «' + cur.name_ru + '» навсегда? Это нельзя отменить. Если нужно просто убрать с сайта - снимите галочку «Показывать на сайте».')) return;
+    try { await api('product_delete', { id: cur.id }); toast('Товар удален'); $('#ed').classList.remove('open'); loadProducts(); } catch (err) { toast(err.message); }
   };
 
   // Загрузка фото: сжимаем в браузере до 1200 px, отправляем на сервер
@@ -182,11 +182,11 @@ if (CSRF) {
       await loadXLSX();
       const wb = XLSX.read(await fl.arrayBuffer());
       const rows = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1 });
-      // Формат прайса 1С: B — №, C — наименование, E — единица, F — цена, G — остаток
+      // Формат прайса 1С: B - №, C - наименование, E - единица, F - цена, G - остаток
       impRows = rows.filter(r => typeof r[1] === 'number' && r[2]).map(r => ({ name: String(r[2]).replace(/\s+/g, ' ').trim(), unit: r[4] || 'шт', price: typeof r[5] === 'number' ? r[5] : null, stock: typeof r[6] === 'number' ? r[6] : 0 }));
       const skip = /бензин|бытовая химия|канц|товары не на продажу|зарядное|сменных модулей|полиэтиленовый пакет/i;
       impRows = impRows.filter(r => !skip.test(r.name));
-      $('#imppre').textContent = impRows.length ? `В файле найдено ${impRows.length} позиций. Нажмите «Обновить каталог».` : 'Не нашёл строк с товарами. Проверьте, что это прайс из 1С (№ в столбце B, наименование в C, цена в F, остаток в G).';
+      $('#imppre').textContent = impRows.length ? `В файле найдено ${impRows.length} позиций. Нажмите «Обновить каталог».` : 'Не нашел строк с товарами. Проверьте, что это прайс из 1С (№ в столбце B, наименование в C, цена в F, остаток в G).';
       $('#impGo').hidden = !impRows.length;
     } catch (err) { $('#imppre').textContent = err.message; }
   };
@@ -207,7 +207,7 @@ if (CSRF) {
     const j = await api('orders');
     $('#olist').innerHTML = j.orders.length ? j.orders.map(o => `<details class="ord"><summary><b>№${o.id}</b><span>${new Date(o.created_at * 1000).toLocaleString('ru-RU')}</span><span>${esc(o.client || 'без имени')}</span>${o.phone ? `<a href="tel:${esc(o.phone)}">${esc(o.phone)}</a>` : ''}<b>${fmt(o.total)} ₸</b>${+o.monthly ? '<span class="tag">Ежемесячно</span>' : ''}</summary>
       ${o.address ? `<p class="note">Адрес: ${esc(o.address)}</p>` : ''}${o.comment ? `<p class="note">Комментарий: ${esc(o.comment)}</p>` : ''}
-      <ul>${(o.items || []).map(i => `<li>${esc(i.n)} — ${i.q} ${esc(i.u)} × ${fmt(i.p)} ₸</li>`).join('')}</ul></details>`).join('') : '<p class="note">Заказов пока нет.</p>';
+      <ul>${(o.items || []).map(i => `<li>${esc(i.n)} - ${i.q} ${esc(i.u)} × ${fmt(i.p)} ₸</li>`).join('')}</ul></details>`).join('') : '<p class="note">Заказов пока нет.</p>';
   }
 
   /* ---------- Настройки ---------- */
@@ -224,7 +224,7 @@ if (CSRF) {
   /* ---------- Пароль ---------- */
   $('#pwdForm').addEventListener('submit', async e => {
     e.preventDefault();
-    try { await api('password', { old: $('#p_old').value, new: $('#p_new').value }); toast('Пароль изменён'); e.target.reset(); } catch (err) { toast(err.message); }
+    try { await api('password', { old: $('#p_old').value, new: $('#p_new').value }); toast('Пароль изменен'); e.target.reset(); } catch (err) { toast(err.message); }
   });
 
   loadProducts().catch(err => toast(err.message));

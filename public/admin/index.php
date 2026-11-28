@@ -67,7 +67,7 @@ header('Cache-Control: no-store');
   <section id="t-imp" hidden>
     <div class="box">
       <h2>Обновить цены и остатки из 1С</h2>
-      <p>Выгрузите из 1С прайс в Excel (как «Прайс на 06.11.2026») и выберите файл. Сайт найдёт товары по названию, обновит цены и остатки, а новые позиции добавит с меткой «Новинка» в раздел «Инструменты» — их раздел потом можно поправить.</p>
+      <p>Выгрузите из 1С прайс в Excel (как «Прайс на 06.11.2026») и выберите файл. Сайт найдет товары по названию, обновит цены и остатки, а новые позиции добавит с меткой «Новинка» в раздел «Инструменты» - их раздел потом можно поправить.</p>
       <input type="file" id="xfile" accept=".xlsx,.xls" class="drop">
       <p id="imppre" class="note"></p>
       <button class="big wa" id="impGo" hidden>Обновить каталог</button>
@@ -92,9 +92,9 @@ header('Cache-Control: no-store');
         <div><label for="s_to">До</label><input id="s_to" name="to" type="time"></div>
       </div>
       <label for="s_free">Бесплатная доставка от, ₸</label><input id="s_free" name="free_from" inputmode="numeric">
-      <label for="s_away_ru">Автоответ вне рабочего времени — русский</label><textarea id="s_away_ru" name="away_ru" rows="2"></textarea>
-      <label for="s_away_kz">Автоответ — қазақша</label><textarea id="s_away_kz" name="away_kz" rows="2"></textarea>
-      <label for="s_away_en">Автоответ — English</label><textarea id="s_away_en" name="away_en" rows="2"></textarea>
+      <label for="s_away_ru">Автоответ вне рабочего времени - русский</label><textarea id="s_away_ru" name="away_ru" rows="2"></textarea>
+      <label for="s_away_kz">Автоответ - қазақша</label><textarea id="s_away_kz" name="away_kz" rows="2"></textarea>
+      <label for="s_away_en">Автоответ - English</label><textarea id="s_away_en" name="away_en" rows="2"></textarea>
       <button class="big wa" type="submit">Сохранить</button>
     </form>
   </section>
