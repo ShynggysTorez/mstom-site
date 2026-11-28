@@ -1,8 +1,7 @@
-name: Выкладка на hoster.kz
+name: Выкладка на hoster.kz по FTP (запасной способ)
 
+# Основной способ — Git в панели Plesk (см. README). Этот запускается только вручную.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
