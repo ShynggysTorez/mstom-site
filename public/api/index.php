@@ -197,6 +197,16 @@ try {
             if ($old && str_starts_with($old, '/uploads/')) @unlink(__DIR__ . '/..' . $old);
             json_out(['ok' => 1, 'img' => "/uploads/$name"]);
 
+        case 'photo_delete':
+            need_admin();
+            $id = (int)(body()['id'] ?? 0);
+            $st = db()->prepare('SELECT img FROM products WHERE id = ?');
+            $st->execute([$id]);
+            $img = $st->fetchColumn();
+            db()->prepare('UPDATE products SET img = NULL, updated_at = ? WHERE id = ?')->execute([time(), $id]);
+            if ($img && str_starts_with($img, '/uploads/') && !str_contains($img, '..')) @unlink(__DIR__ . '/..' . $img);
+            json_out(['ok' => 1]);
+
         case 'import':
             // Обновление цен и остатков из прайса 1С. Строки уже разобраны в браузере.
             need_admin();

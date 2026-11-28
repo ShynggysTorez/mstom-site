@@ -98,7 +98,7 @@ if (CSRF) {
     $('#edForm').innerHTML = `
       <div class="edpic"><span class="thumb" id="edImg">${cur.img ? `<img src="${esc(cur.img)}" alt="">` : ICO}</span>
         <div><label class="add" style="display:inline-grid;place-items:center;padding:0 16px;height:44px;cursor:pointer;color:#fff">${cur.img ? 'Заменить фото' : 'Добавить фото'}<input type="file" accept="image/*" id="edFile" hidden></label>
-        <p class="note">${id ? 'Фото сжимается автоматически.' : 'Фото можно добавить после первого сохранения.'}</p></div></div>
+        ${cur.img ? '<button type="button" class="big sec" id="edPhotoDel" style="height:40px;margin-top:8px;padding:0 14px;font-size:14px">Удалить фото</button>' : ''}<p class="note">${id ? 'Фото сжимается автоматически.' : 'Фото можно добавить после первого сохранения.'}</p></div></div>
       <label for="e_ru">Название - русский *</label><input id="e_ru" name="name_ru" value="${esc(cur.name_ru)}" required>
       <div class="row2"><div><label for="e_kz">Атауы - қазақша</label><input id="e_kz" name="name_kz" value="${esc(cur.name_kz)}"></div>
       <div><label for="e_en">Name - English</label><input id="e_en" name="name_en" value="${esc(cur.name_en)}"></div></div>
@@ -135,6 +135,20 @@ if (CSRF) {
     if (!cur.id || !confirm('Удалить товар «' + cur.name_ru + '» навсегда? Это нельзя отменить. Если нужно просто убрать с сайта - снимите галочку «Показывать на сайте».')) return;
     try { await api('product_delete', { id: cur.id }); toast('Товар удален'); $('#ed').classList.remove('open'); loadProducts(); } catch (err) { toast(err.message); }
   };
+
+  // Удаление фото
+  $('#edForm').addEventListener('click', async e => {
+    if (e.target.id !== 'edPhotoDel' || !cur.id) return;
+    if (!confirm('Удалить фото у товара «' + cur.name_ru + '»?')) return;
+    try {
+      await api('photo_delete', { id: cur.id });
+      cur.img = null;
+      const p = P.find(x => x.id === cur.id); if (p) p.img = null;
+      renderList();
+      openEd(cur.id);
+      toast('Фото удалено');
+    } catch (err) { toast(err.message); }
+  });
 
   // Загрузка фото: сжимаем в браузере до 1200 px, отправляем на сервер
   $('#edForm').addEventListener('change', async e => {
