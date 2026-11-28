@@ -1,0 +1,64 @@
+name: Выкладка на hoster.kz
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Получить код
+        uses: actions/checkout@v4
+
+      - name: Установить PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Проверить PHP-файлы на ошибки
+        run: |
+          find public -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: Создать файл настроек из секретов
+        env:
+          DB_HOST: ${{ secrets.DB_HOST }}
+          DB_NAME: ${{ secrets.DB_NAME }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASS: ${{ secrets.DB_PASS }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          test -n "$DB_NAME" || { echo "Не задан секрет DB_NAME"; exit 1; }
+          test -n "$SITE_URL" || { echo "Не задан секрет SITE_URL"; exit 1; }
+          php -r '
+            $c = ["db" => [
+                "driver" => "mysql",
+                "host" => getenv("DB_HOST") ?: "localhost",
+                "name" => getenv("DB_NAME"),
+                "user" => getenv("DB_USER"),
+                "pass" => getenv("DB_PASS"),
+              ],
+              "site_url" => rtrim(getenv("SITE_URL"), "/"),
+            ];
+            file_put_contents("public/inc/config.php", "<?php\nreturn " . var_export($c, true) . ";\n");
+          '
+          php -l public/inc/config.php
+
+      - name: Загрузить сайт по FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./public/
+          server-dir: ${{ secrets.FTP_DIR }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.DS_Store

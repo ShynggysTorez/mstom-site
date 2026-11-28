@@ -1,0 +1,6162 @@
+[
+{
+"name": "Зажим asr-08",
+"cat": "instr",
+"unit": "шт",
+"price": 6000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Зажим asr-12tc",
+"cat": "instr",
+"unit": "шт",
+"price": 9000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Зажим метью asr-10тс",
+"cat": "instr",
+"unit": "шт",
+"price": 6000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Зонд ad-145",
+"cat": "instr",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Зонд ad-89",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Зонд ad-99",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Зонды ad-98",
+"cat": "instr",
+"unit": "шт",
+"price": 7500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Инструмент an-endo1",
+"cat": "instr",
+"unit": "шт",
+"price": 15000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Инструмент an-endo2",
+"cat": "instr",
+"unit": "шт",
+"price": 15000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Кольцо для матрицы секцион ad19-206",
+"cat": "instr",
+"unit": "шт",
+"price": 3500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Корневой элеватор ae-01",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Корневой элеватор ae-02",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Корневой элеватор ae-03",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Люксатор ae-px-12",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Люксатор ae-px13",
+"cat": "instr",
+"unit": "шт",
+"price": 11000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Люксатор md 13-27",
+"cat": "instr",
+"unit": "шт",
+"price": 3500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Люксатор md 13-28",
+"cat": "instr",
+"unit": "шт",
+"price": 9000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Люксатор md13-41",
+"cat": "instr",
+"unit": "шт",
+"price": 3500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Ножницы asr пакистан",
+"cat": "instr",
+"unit": "шт",
+"price": 4500,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Ножницы кастровиха аку",
+"cat": "instr",
+"unit": "шт",
+"price": 17000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Парадонт.зонд ad-112",
+"cat": "instr",
+"unit": "шт",
+"price": 3500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Пародонтологический зонд ad-100",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Пародонтологический зонд ad-142",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Пародонтологический зонд ad-143",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Пародонтологический зонд ad-146",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Пробойники ad19-244",
+"cat": "instr",
+"unit": "шт",
+"price": 22000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Трепаны черные ad-tpd",
+"cat": "instr",
+"unit": "шт",
+"price": 45000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Щипцы ae-se22",
+"cat": "instr",
+"unit": "шт",
+"price": 9000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Щипцы для удаления 1200/160",
+"cat": "instr",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Щипцы для удаления ae-se1",
+"cat": "instr",
+"unit": "шт",
+"price": 40000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Щипцы для удаления ae-se17/51",
+"cat": "instr",
+"unit": "шт",
+"price": 9000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Щипцы для удаления ae-te9",
+"cat": "instr",
+"unit": "шт",
+"price": 9000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Щипцы для удаления ae/18",
+"cat": "instr",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Экскаватор lucas 85s",
+"cat": "instr",
+"unit": "шт",
+"price": 15000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Ершики для чистки штучно",
+"cat": "consum",
+"unit": "шт",
+"price": 1200,
+"stock": 77,
+"is_new": 0
+},
+{
+"name": "Канюли бело-синие 100 шт",
+"cat": "consum",
+"unit": "шт",
+"price": 7000,
+"stock": 152,
+"is_new": 0
+},
+{
+"name": "Кисточки для бонда JN",
+"cat": "rest",
+"unit": "шт",
+"price": 2000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Лезвие на скальпель JN 100шт.",
+"cat": "surg",
+"unit": "шт",
+"price": 7000,
+"stock": 63,
+"is_new": 0
+},
+{
+"name": "Насадки белые 100шт.",
+"cat": "consum",
+"unit": "шт",
+"price": 3000,
+"stock": 50,
+"is_new": 0
+},
+{
+"name": "Нож зуботехнический",
+"cat": "instr",
+"unit": "шт",
+"price": 1200,
+"stock": 30,
+"is_new": 0
+},
+{
+"name": "Пластины для кап JN",
+"cat": "ortho",
+"unit": "шт",
+"price": 8000,
+"stock": 15,
+"is_new": 0
+},
+{
+"name": "Полир ева набор JN",
+"cat": "polish",
+"unit": "шт",
+"price": 4500,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Роторасширители JN",
+"cat": "izol",
+"unit": "шт",
+"price": 8000,
+"stock": 9,
+"is_new": 0
+},
+{
+"name": "Спиртовка JN",
+"cat": "consum",
+"unit": "шт",
+"price": 3000,
+"stock": 23,
+"is_new": 0
+},
+{
+"name": "Шарики для вакуумформера JN",
+"cat": "equip",
+"unit": "шт",
+"price": 1000,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Шприцы эндо 3ml 100шт",
+"cat": "endo",
+"unit": "шт",
+"price": 4000,
+"stock": 45,
+"is_new": 0
+},
+{
+"name": "Шприцы эндо 5 мл",
+"cat": "endo",
+"unit": "шт",
+"price": 5000,
+"stock": 31,
+"is_new": 0
+},
+{
+"name": "Штифты стекло 100 шт JN",
+"cat": "endo",
+"unit": "шт",
+"price": 3500,
+"stock": 56,
+"is_new": 0
+},
+{
+"name": "Щетки для финишной JN",
+"cat": "polish",
+"unit": "шт",
+"price": 500,
+"stock": 471,
+"is_new": 0
+},
+{
+"name": "Клампы АКУ",
+"cat": "izol",
+"unit": "шт",
+"price": 3500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Полиры Кагаяки штучно",
+"cat": "polish",
+"unit": "шт",
+"price": 1500,
+"stock": 412,
+"is_new": 0
+},
+{
+"name": "Артикаин Инибса 100 шт.",
+"cat": "surg",
+"unit": "шт",
+"price": 75000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Артикаин Инибса 50 карпул",
+"cat": "surg",
+"unit": "шт",
+"price": 44000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Артикаин Хлорид 4%",
+"cat": "surg",
+"unit": "шт",
+"price": 22000,
+"stock": 27,
+"is_new": 0
+},
+{
+"name": "Дисилан гель анестезирующий",
+"cat": "surg",
+"unit": "шт",
+"price": 5500,
+"stock": 37,
+"is_new": 0
+},
+{
+"name": "Мепивастезин 3%",
+"cat": "surg",
+"unit": "шт",
+"price": 36000,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Септанест",
+"cat": "surg",
+"unit": "шт",
+"price": 24000,
+"stock": 36,
+"is_new": 0
+},
+{
+"name": "Heliobond",
+"cat": "rest",
+"unit": "шт",
+"price": 42000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Monobond Etch and prime",
+"cat": "rest",
+"unit": "флак",
+"price": 119000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Tokuyama Bond Force II",
+"cat": "rest",
+"unit": "шт",
+"price": 39900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Бонд Ортосоло Orthosolo 5ml",
+"cat": "rest",
+"unit": "шт",
+"price": 42000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Оптибонд соло плюс 3 мл",
+"cat": "rest",
+"unit": "шт",
+"price": 26000,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Оптибонд Соло плюс 5 мл",
+"cat": "rest",
+"unit": "флак",
+"price": 30000,
+"stock": 17,
+"is_new": 0
+},
+{
+"name": "Прайм бонд универсал",
+"cat": "rest",
+"unit": "шт",
+"price": 45000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "С-бонд",
+"cat": "rest",
+"unit": "шт",
+"price": 6000,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Бор карбидный 17.010",
+"cat": "bory",
+"unit": "шт",
+"price": 2500,
+"stock": 55,
+"is_new": 0
+},
+{
+"name": "Боры алмазные",
+"cat": "bory",
+"unit": "шт",
+"price": 1500,
+"stock": 417,
+"is_new": 0
+},
+{
+"name": "Боры алмазные Dendia",
+"cat": "bory",
+"unit": "шт",
+"price": 1500,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Боры тверд",
+"cat": "bory",
+"unit": "шт",
+"price": 2500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Фрезы зуботехнические",
+"cat": "bory",
+"unit": "шт",
+"price": 2500,
+"stock": 18,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (15-40)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 100,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (15)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 68,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (20)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 130,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (25)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 68,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (30)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 120,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (35)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 55,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (45-80)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02 (45)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 36,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02(40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 75,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02(50)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02(55)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 22,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02(70)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 23,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 02(80)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 25,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04 (15-40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 71,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04 (15)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04 (20)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 71,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04 (25)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 71,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04 (30)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 72,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04 (35)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 74,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 04(45-80)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 30,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (15-40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (15)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 50,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (20)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 44,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (25)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 58,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (30)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 50,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 41,
+"is_new": 0
+},
+{
+"name": "Absorber paper Points 06 (45-80)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 46,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (15-40)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 112,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (15)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 26,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (20)",
+"cat": "bory",
+"unit": "шт",
+"price": 1350,
+"stock": 103,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (25)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 123,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (30)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 48,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (35)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 54,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 02 (40)",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 60,
+"is_new": 0
+},
+{
+"name": "Gutta percha 02 конус 45-80",
+"cat": "bory",
+"unit": "шт",
+"price": 1250,
+"stock": 19,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 45-80",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 38,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (15-40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 22,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (15)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 19,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (20)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 17,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (35)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 35,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (45)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (50)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (55)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (60)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 19,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (70)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 17,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 04 (80)",
+"cat": "bory",
+"unit": "шт",
+"price": 2000,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Gutta percha 06 (15-40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (15)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 56,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (20)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 44,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (25)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 47,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (30)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (35)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 55,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (40)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 45,
+"is_new": 0
+},
+{
+"name": "Gutta Percha 06 (45-80)",
+"cat": "bory",
+"unit": "шт",
+"price": 2200,
+"stock": 24,
+"is_new": 0
+},
+{
+"name": "Аквамусс спрей",
+"cat": "consum",
+"unit": "шт",
+"price": 2000,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "ЕДПО-05-05",
+"cat": "consum",
+"unit": "шт",
+"price": 15500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Хлоргексидин 0.05% 100мл.",
+"cat": "consum",
+"unit": "шт",
+"price": 250,
+"stock": 27,
+"is_new": 0
+},
+{
+"name": "ДИСКИ 1.731",
+"cat": "polish",
+"unit": "шт",
+"price": 3500,
+"stock": 97,
+"is_new": 0
+},
+{
+"name": "ДИСКИ шлиф с метал втулкой 1.070",
+"cat": "polish",
+"unit": "упак",
+"price": 4500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "ДИСКИ шлиф с метал втулкой 1.071",
+"cat": "polish",
+"unit": "упак",
+"price": 4500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "ДИСКИ шлиф с метал втулкой 1.075",
+"cat": "polish",
+"unit": "упак",
+"price": 7000,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Диски шлиф с метал втулкой 2.731",
+"cat": "polish",
+"unit": "шт",
+"price": 3500,
+"stock": 32,
+"is_new": 0
+},
+{
+"name": "Диски шлифовальные 1.732",
+"cat": "polish",
+"unit": "шт",
+"price": 3500,
+"stock": 38,
+"is_new": 0
+},
+{
+"name": "Диски шлифовальные 2.731",
+"cat": "polish",
+"unit": "шт",
+"price": 2500,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Система Sof-Lex",
+"cat": "polish",
+"unit": "упак",
+"price": 11000,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "EsFlow A1 (2грх2шпр)",
+"cat": "rest",
+"unit": "шт",
+"price": 8000,
+"stock": 18,
+"is_new": 0
+},
+{
+"name": "EsFlow A3 (2грх2шпр)",
+"cat": "rest",
+"unit": "шт",
+"price": 8000,
+"stock": 19,
+"is_new": 0
+},
+{
+"name": "ESTELITE UNIVERSAL flow high L оттенок A2/(А1/А3)",
+"cat": "rest",
+"unit": "шт",
+"price": 19900,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "ESTELITE UNIVERSAL flow high L оттенок A3",
+"cat": "rest",
+"unit": "шт",
+"price": 19900,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "I-flow A2",
+"cat": "rest",
+"unit": "шт",
+"price": 7500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "I-flow A3",
+"cat": "rest",
+"unit": "шт",
+"price": 7500,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Megafill Flow",
+"cat": "rest",
+"unit": "шт",
+"price": 21000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Иглы для промывания эндодонтические однораз.стерил. Single C-K Endo",
+"cat": "endo",
+"unit": "шт",
+"price": 280,
+"stock": 550,
+"is_new": 0
+},
+{
+"name": "Иглы корневые ассорти",
+"cat": "surg",
+"unit": "шт",
+"price": 2900,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Иглы стоматoлогические 27 G 35mm",
+"cat": "surg",
+"unit": "шт",
+"price": 2800,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Иглы стоматoлогические 27 G 38mm",
+"cat": "surg",
+"unit": "шт",
+"price": 28,
+"stock": 1100,
+"is_new": 0
+},
+{
+"name": "Иглы стоматoлогические 30 G 12mm",
+"cat": "surg",
+"unit": "шт",
+"price": 28,
+"stock": 2900,
+"is_new": 0
+},
+{
+"name": "Иглы стоматoлогические 30 G 25mm",
+"cat": "surg",
+"unit": "шт",
+"price": 28,
+"stock": 1900,
+"is_new": 0
+},
+{
+"name": "442-443XSL",
+"cat": "instr",
+"unit": "шт",
+"price": 24900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "46-49XSL Гладилка серповидная",
+"cat": "instr",
+"unit": "шт",
+"price": 23500,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "662160 Элеватор корневой изогнутый",
+"cat": "instr",
+"unit": "шт",
+"price": 14200,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "668820 элеватор",
+"cat": "instr",
+"unit": "шт",
+"price": 14600,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "LM 444-445 XSI",
+"cat": "instr",
+"unit": "шт",
+"price": 22500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "LM 46-49 гладилка серповидная",
+"cat": "instr",
+"unit": "шт",
+"price": 24900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "LM 481-487 направители",
+"cat": "instr",
+"unit": "шт",
+"price": 24900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "LM 488-489 направители",
+"cat": "instr",
+"unit": "шт",
+"price": 24900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "LM 496-497 направители",
+"cat": "instr",
+"unit": "шт",
+"price": 22500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Rubber Dam для кламп",
+"cat": "instr",
+"unit": "шт",
+"price": 24700,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Гладилка серповидная",
+"cat": "instr",
+"unit": "шт",
+"price": 1000,
+"stock": 33,
+"is_new": 0
+},
+{
+"name": "Гладилка шаровидная",
+"cat": "instr",
+"unit": "шт",
+"price": 900,
+"stock": 27,
+"is_new": 0
+},
+{
+"name": "Дискодержатель угловой",
+"cat": "instr",
+"unit": "шт",
+"price": 1500,
+"stock": 42,
+"is_new": 0
+},
+{
+"name": "Дозатор сенсорный для подачи мыла",
+"cat": "instr",
+"unit": "шт",
+"price": 58600,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "ЕДПО-01-01",
+"cat": "instr",
+"unit": "шт",
+"price": 8000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Зажим москито",
+"cat": "instr",
+"unit": "шт",
+"price": 3000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Зеркало без ручки",
+"cat": "instr",
+"unit": "шт",
+"price": 1000,
+"stock": 108,
+"is_new": 0
+},
+{
+"name": "Зонд зубной Струм",
+"cat": "instr",
+"unit": "шт",
+"price": 1000,
+"stock": 56,
+"is_new": 0
+},
+{
+"name": "Индикаторы МЕДТЕСТ 1000шт.",
+"cat": "instr",
+"unit": "упак",
+"price": 8000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Канюли желтые 50шт.",
+"cat": "instr",
+"unit": "шт",
+"price": 5000,
+"stock": 33,
+"is_new": 0
+},
+{
+"name": "Канюли синие 50 шт.",
+"cat": "instr",
+"unit": "шт",
+"price": 5500,
+"stock": 57,
+"is_new": 0
+},
+{
+"name": "Лоток стом",
+"cat": "instr",
+"unit": "шт",
+"price": 2800,
+"stock": 76,
+"is_new": 0
+},
+{
+"name": "Набор для реставрации металлический",
+"cat": "instr",
+"unit": "шт",
+"price": 30000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Набор коффердам",
+"cat": "instr",
+"unit": "шт",
+"price": 42000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Набор ортодонтических инструментов",
+"cat": "instr",
+"unit": "шт",
+"price": 75000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Набор щипцов детских",
+"cat": "instr",
+"unit": "шт",
+"price": 65000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Насадки Скейлер",
+"cat": "instr",
+"unit": "шт",
+"price": 2500,
+"stock": 105,
+"is_new": 0
+},
+{
+"name": "Насадки эндочак",
+"cat": "instr",
+"unit": "шт",
+"price": 3500,
+"stock": 19,
+"is_new": 0
+},
+{
+"name": "Ножницы глазные изогнутые-прямые",
+"cat": "instr",
+"unit": "шт",
+"price": 3000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Пистолет 1;1",
+"cat": "instr",
+"unit": "шт",
+"price": 7500,
+"stock": 12,
+"is_new": 0
+},
+{
+"name": "Пистолет 1:4",
+"cat": "instr",
+"unit": "шт",
+"price": 7500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Расцветка Вита",
+"cat": "instr",
+"unit": "шт",
+"price": 11000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Ручка для зеркала",
+"cat": "instr",
+"unit": "шт",
+"price": 900,
+"stock": 45,
+"is_new": 0
+},
+{
+"name": "Скальпель Surgical Blades Sterile №11",
+"cat": "instr",
+"unit": "шт",
+"price": 15000,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №11",
+"cat": "instr",
+"unit": "шт",
+"price": 150,
+"stock": 220,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №11 LuxSutures",
+"cat": "instr",
+"unit": "упак",
+"price": 3900,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №12",
+"cat": "instr",
+"unit": "шт",
+"price": 160,
+"stock": 170,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №12 LuxSutures",
+"cat": "instr",
+"unit": "упак",
+"price": 3900,
+"stock": 9,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №13",
+"cat": "instr",
+"unit": "шт",
+"price": 150,
+"stock": 80,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №15",
+"cat": "instr",
+"unit": "шт",
+"price": 160,
+"stock": 150,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №15 LuxSutures",
+"cat": "instr",
+"unit": "упак",
+"price": 3900,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №15C LuxSutures",
+"cat": "instr",
+"unit": "упак",
+"price": 3900,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №15с",
+"cat": "instr",
+"unit": "шт",
+"price": 160,
+"stock": 80,
+"is_new": 0
+},
+{
+"name": "Стекло д/замешивания ВладМиВа",
+"cat": "instr",
+"unit": "шт",
+"price": 1000,
+"stock": 26,
+"is_new": 0
+},
+{
+"name": "Чашка петри стекло",
+"cat": "instr",
+"unit": "шт",
+"price": 1800,
+"stock": 33,
+"is_new": 0
+},
+{
+"name": "Шпатель для цемента",
+"cat": "instr",
+"unit": "шт",
+"price": 1000,
+"stock": 46,
+"is_new": 0
+},
+{
+"name": "Шприц карпульный",
+"cat": "instr",
+"unit": "шт",
+"price": 9600,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Штопфер-гладилка №1",
+"cat": "instr",
+"unit": "шт",
+"price": 1000,
+"stock": 30,
+"is_new": 0
+},
+{
+"name": "Штопфер-гладилка №2",
+"cat": "instr",
+"unit": "шт",
+"price": 900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Щипцы пакистан",
+"cat": "instr",
+"unit": "шт",
+"price": 6000,
+"stock": 12,
+"is_new": 0
+},
+{
+"name": "Элеватор 666555",
+"cat": "instr",
+"unit": "шт",
+"price": 13000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Элеватор 666560",
+"cat": "instr",
+"unit": "шт",
+"price": 13000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Элеваторы Пакистан",
+"cat": "instr",
+"unit": "шт",
+"price": 4500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Эндолинейка металл кольцо",
+"cat": "instr",
+"unit": "шт",
+"price": 1700,
+"stock": 45,
+"is_new": 0
+},
+{
+"name": "Клинья оранж 100 шт 1.181",
+"cat": "matrix",
+"unit": "упак",
+"price": 1500,
+"stock": 28,
+"is_new": 0
+},
+{
+"name": "Клинья фиксирующие дерев. 2-х типов, 100шт. (1.080)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1700,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Клинья фиксирующие дерев. 6 типов, 400шт. (1.085)",
+"cat": "matrix",
+"unit": "шт",
+"price": 6000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Клинья фиксирующие дерев. белые 100шт. (1.182)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Abscess Remedy",
+"cat": "therapy",
+"unit": "шт",
+"price": 26500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "ADSEAL",
+"cat": "endo",
+"unit": "шт",
+"price": 9200,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Base it 2гр",
+"cat": "rest",
+"unit": "шт",
+"price": 4500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Biner LC",
+"cat": "rest",
+"unit": "шт",
+"price": 6900,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Biocal (Dentin)",
+"cat": "therapy",
+"unit": "шт",
+"price": 6500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Biofix",
+"cat": "therapy",
+"unit": "шт",
+"price": 20000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Charm Temp Crown",
+"cat": "ortho",
+"unit": "шт",
+"price": 19000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Clinpro powder",
+"cat": "prof",
+"unit": "шт",
+"price": 46000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "I-EDTA Gel",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "MD-ChelCream (шприц)",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Metapaste",
+"cat": "endo",
+"unit": "шт",
+"price": 7900,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Occlufast Rock Zhemack",
+"cat": "ortho",
+"unit": "шт",
+"price": 19000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Prime Dent Adhesive Kit VLC Orthodontic № 008006",
+"cat": "rest",
+"unit": "шт",
+"price": 35000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "PROTEMP4-a1",
+"cat": "ortho",
+"unit": "шт",
+"price": 80000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "PROTEMP4-А2",
+"cat": "ortho",
+"unit": "шт",
+"price": 69000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "U files 30",
+"cat": "endo",
+"unit": "шт",
+"price": 5500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Ultracal шпрц",
+"cat": "endo",
+"unit": "шт",
+"price": 4000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "UlTRASEAL шпр",
+"cat": "rest",
+"unit": "шт",
+"price": 19500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "ViscoStat Clear Kit",
+"cat": "rest",
+"unit": "шт",
+"price": 57000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Альванес с йодоформом",
+"cat": "surg",
+"unit": "упак",
+"price": 7800,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Альванес с линкомицином (уп.-30шт)",
+"cat": "surg",
+"unit": "шт",
+"price": 8400,
+"stock": 22,
+"is_new": 0
+},
+{
+"name": "Альванес с хлоргексидином и метронидаз. (уп.-30шт)",
+"cat": "surg",
+"unit": "шт",
+"price": 8200,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Ангидрин",
+"cat": "therapy",
+"unit": "шт",
+"price": 2000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Воск моделировочный",
+"cat": "ortho",
+"unit": "шт",
+"price": 3500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Гипохлоран",
+"cat": "endo",
+"unit": "шт",
+"price": 7500,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Гипохлорит Натрия Sodium Hypochlorite 3%",
+"cat": "endo",
+"unit": "шт",
+"price": 1750,
+"stock": 89,
+"is_new": 0
+},
+{
+"name": "Девит Арс",
+"cat": "therapy",
+"unit": "шт",
+"price": 7500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Дентин паста (цитрон) 50 гр",
+"cat": "therapy",
+"unit": "шт",
+"price": 1250,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Индивидуальные ложки Megatray",
+"cat": "ortho",
+"unit": "шт",
+"price": 28000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Кальсепт",
+"cat": "endo",
+"unit": "шт",
+"price": 9900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Кальций Индия 100гр",
+"cat": "endo",
+"unit": "шт",
+"price": 7000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Капрамин",
+"cat": "therapy",
+"unit": "флак",
+"price": 2500,
+"stock": 17,
+"is_new": 0
+},
+{
+"name": "Крезодент жидкость",
+"cat": "endo",
+"unit": "флак",
+"price": 1800,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Крезодент паста 25 гр",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Лента стом. стекловолоконная для шинирования Interlig",
+"cat": "rest",
+"unit": "шт",
+"price": 6500,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Маски 50шт.",
+"cat": "consum",
+"unit": "упак",
+"price": 18,
+"stock": 4350,
+"is_new": 0
+},
+{
+"name": "Нон арсеник-стом материал для девитализации",
+"cat": "therapy",
+"unit": "шт",
+"price": 5000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Плавиковая кислота",
+"cat": "ortho",
+"unit": "шт",
+"price": 10500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Пульпотек",
+"cat": "therapy",
+"unit": "шт",
+"price": 36500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Резодент",
+"cat": "endo",
+"unit": "шт",
+"price": 3500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Сольвадент жидкость",
+"cat": "therapy",
+"unit": "шт",
+"price": 2500,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Тиэдент",
+"cat": "therapy",
+"unit": "шт",
+"price": 9500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Фенопласт",
+"cat": "ortho",
+"unit": "шт",
+"price": 5000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Фиссурит ФX шприцы 2х2.5г, аппликационные канюли тип 40",
+"cat": "prof",
+"unit": "шт",
+"price": 33000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Эдеталь гель 5мл",
+"cat": "endo",
+"unit": "шт",
+"price": 5000,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Эндогель №1- 2 3мл",
+"cat": "endo",
+"unit": "шт",
+"price": 2000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Эндометазон Н",
+"cat": "endo",
+"unit": "шт",
+"price": 49900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Эндофил",
+"cat": "endo",
+"unit": "шт",
+"price": 26500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Матрицедержатель 1..007",
+"cat": "matrix",
+"unit": "шт",
+"price": 7000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Матрицедержатель 1..008",
+"cat": "matrix",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Матрицедержатель кольцо 1.299",
+"cat": "matrix",
+"unit": "шт",
+"price": 2700,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.0971)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1850,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.0973)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1850,
+"stock": 45,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.0975)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1500,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.0976)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1850,
+"stock": 73,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.1973)",
+"cat": "matrix",
+"unit": "шт",
+"price": 3800,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Матрицы 35мкм 1.560",
+"cat": "matrix",
+"unit": "шт",
+"price": 1700,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.0972)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1850,
+"stock": 77,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.0974)",
+"cat": "matrix",
+"unit": "шт",
+"price": 1300,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.311)",
+"cat": "matrix",
+"unit": "шт",
+"price": 2800,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.312)",
+"cat": "matrix",
+"unit": "шт",
+"price": 2800,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Матрицы (1.313)",
+"cat": "matrix",
+"unit": "шт",
+"price": 2800,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.094",
+"cat": "matrix",
+"unit": "шт",
+"price": 2000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.198",
+"cat": "matrix",
+"unit": "шт",
+"price": 6000,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.331",
+"cat": "matrix",
+"unit": "шт",
+"price": 1000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.387",
+"cat": "matrix",
+"unit": "шт",
+"price": 2800,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.393",
+"cat": "matrix",
+"unit": "шт",
+"price": 1300,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.505",
+"cat": "matrix",
+"unit": "шт",
+"price": 1200,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.514",
+"cat": "matrix",
+"unit": "шт",
+"price": 1500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.549",
+"cat": "matrix",
+"unit": "шт",
+"price": 3000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Матрицы 1.559",
+"cat": "matrix",
+"unit": "шт",
+"price": 3000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Матрицы замковые 1.330",
+"cat": "matrix",
+"unit": "шт",
+"price": 12000,
+"stock": 9,
+"is_new": 0
+},
+{
+"name": "Матрицы лавсановые в рулоне 1.242",
+"cat": "matrix",
+"unit": "шт",
+"price": 1500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Матрицы лавсановые в рулоне 1.243",
+"cat": "matrix",
+"unit": "шт",
+"price": 1500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Матрицы лавсановые в рулоне 1.244,1.245",
+"cat": "matrix",
+"unit": "шт",
+"price": 1750,
+"stock": 9,
+"is_new": 0
+},
+{
+"name": "Матрицы металлические контур. секционные (1.298)",
+"cat": "matrix",
+"unit": "шт",
+"price": 7000,
+"stock": 9,
+"is_new": 0
+},
+{
+"name": "Zetalabor 5 кг",
+"cat": "ortho",
+"unit": "шт",
+"price": 45000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Zetaplus System компл",
+"cat": "ortho",
+"unit": "шт",
+"price": 25000,
+"stock": 12,
+"is_new": 0
+},
+{
+"name": "Индурент гель 60 мл",
+"cat": "ortho",
+"unit": "шт",
+"price": 7500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Оранваш Джермак Зета Плюс",
+"cat": "ortho",
+"unit": "шт",
+"price": 9500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Силлагум набор",
+"cat": "ortho",
+"unit": "шт",
+"price": 55000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Упен 450 гр",
+"cat": "ortho",
+"unit": "шт",
+"price": 4500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Элит HD +LB normal",
+"cat": "ortho",
+"unit": "шт",
+"price": 19000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Элит HD+ Путти нормал н-р",
+"cat": "ortho",
+"unit": "шт",
+"price": 29000,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Элит зеленый",
+"cat": "ortho",
+"unit": "упак",
+"price": 19000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Микромотор RX-LI-M4-lED",
+"cat": "ortho",
+"unit": "шт",
+"price": null,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Наконечник Pana Max2",
+"cat": "ortho",
+"unit": "шт",
+"price": 49900,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Наконечник НСК S-Max M600L",
+"cat": "ortho",
+"unit": "шт",
+"price": 180000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Наконечник НСТФ-300",
+"cat": "ortho",
+"unit": "шт",
+"price": 23000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Наконечник турбинный T3 RACER MIDWEST",
+"cat": "ortho",
+"unit": "шт",
+"price": 156000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Турбинный со светом Сохо",
+"cat": "ortho",
+"unit": "упак",
+"price": 60000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "1,389 Держатель полосок",
+"cat": "matrix",
+"unit": "шт",
+"price": 5000,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Air flow coxo с порошками",
+"cat": "equip",
+"unit": "шт",
+"price": 85000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Air flow VRN",
+"cat": "equip",
+"unit": "шт",
+"price": 59000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Air Flow аппарат метал китай",
+"cat": "equip",
+"unit": "шт",
+"price": 18500,
+"stock": 0,
+"is_new": 1
+},
+{
+"name": "Beautiful LS BW",
+"cat": "rest",
+"unit": "шт",
+"price": 33500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "C+files RD",
+"cat": "endo",
+"unit": "шт",
+"price": 2800,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Choice шпр",
+"cat": "rest",
+"unit": "шт",
+"price": 29500,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Es temp implant",
+"cat": "ortho",
+"unit": "шт",
+"price": 13000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Gelatamp",
+"cat": "surg",
+"unit": "шт",
+"price": 3550,
+"stock": 14,
+"is_new": 1
+},
+{
+"name": "H-file 31mm 15-40",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 27,
+"is_new": 1
+},
+{
+"name": "LM Cassette",
+"cat": "instr",
+"unit": "шт",
+"price": 20000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "LM красный 63-64",
+"cat": "instr",
+"unit": "шт",
+"price": null,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Optidisc General Assorted Kit арт 4200",
+"cat": "polish",
+"unit": "шт",
+"price": 5500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Optidisc Kerr",
+"cat": "polish",
+"unit": "шт",
+"price": 25000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Pattern resin",
+"cat": "ortho",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Porcelain 2шпр",
+"cat": "ortho",
+"unit": "шт",
+"price": 28000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Porcelain prime",
+"cat": "ortho",
+"unit": "шт",
+"price": 29500,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Prima 2000 5ml",
+"cat": "rest",
+"unit": "шт",
+"price": 19000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Proendo H-file 25mm (25)",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 11,
+"is_new": 1
+},
+{
+"name": "Proendo K-file 25mm (15-40)",
+"cat": "endo",
+"unit": "шт",
+"price": 2300,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Proendo K-file 25mm (15)",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 13,
+"is_new": 1
+},
+{
+"name": "Proendo K-file 25mm (25)",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Proendo K-file 25mm (30)",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 19,
+"is_new": 1
+},
+{
+"name": "Q core Syringable shade a3",
+"cat": "rest",
+"unit": "шт",
+"price": 35000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Sdr plus",
+"cat": "rest",
+"unit": "шт",
+"price": 49000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "SDR штучно",
+"cat": "rest",
+"unit": "шт",
+"price": 11000,
+"stock": 23,
+"is_new": 1
+},
+{
+"name": "Silan 2шпр",
+"cat": "ortho",
+"unit": "шт",
+"price": 28000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Spreders 25mm RD",
+"cat": "endo",
+"unit": "шт",
+"price": 2300,
+"stock": 25,
+"is_new": 1
+},
+{
+"name": "UltraPac",
+"cat": "endo",
+"unit": "шт",
+"price": 9900,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Uni etch 32% bisco 5гр",
+"cat": "rest",
+"unit": "шт",
+"price": 4500,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Viopex",
+"cat": "endo",
+"unit": "упак",
+"price": 10000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Адгезив для ложек Universal tray adhgesive",
+"cat": "ortho",
+"unit": "шт",
+"price": 10000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Апекслакатор RD Аpex-s",
+"cat": "equip",
+"unit": "шт",
+"price": 65000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Аппликаторы Евронда",
+"cat": "rest",
+"unit": "шт",
+"price": 1500,
+"stock": 40,
+"is_new": 1
+},
+{
+"name": "Артикуляционная бумага Бауш 200микрон",
+"cat": "ortho",
+"unit": "шт",
+"price": 11000,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Артикуляционная бумага Бауш 8мкр",
+"cat": "ortho",
+"unit": "шт",
+"price": 13000,
+"stock": 6,
+"is_new": 1
+},
+{
+"name": "Артикуляционная бумага подкова Бауш 40микрон",
+"cat": "ortho",
+"unit": "шт",
+"price": 13000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Бахилы плотные 30мкр 100штук",
+"cat": "consum",
+"unit": "шт",
+"price": 18,
+"stock": 0,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ162А,314.016",
+"cat": "bory",
+"unit": "шт",
+"price": 11000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ162А.204.016",
+"cat": "bory",
+"unit": "шт",
+"price": 9000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ162А.205.018",
+"cat": "bory",
+"unit": "шт",
+"price": 12000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ163А 104.014",
+"cat": "bory",
+"unit": "шт",
+"price": 8000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ163А 204.014",
+"cat": "bory",
+"unit": "шт",
+"price": 9000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ166.104.021",
+"cat": "bory",
+"unit": "шт",
+"price": 9000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ167 104.023",
+"cat": "bory",
+"unit": "шт",
+"price": 12000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ269.314.016",
+"cat": "bory",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры Линдеман СВ269GK.314.016",
+"cat": "bory",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Боры набор Dendia",
+"cat": "bory",
+"unit": "шт",
+"price": 15000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Валики 1000шт.",
+"cat": "consum",
+"unit": "шт",
+"price": 3000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Вариолинк катализатор",
+"cat": "ortho",
+"unit": "шт",
+"price": 23000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Войлочные круги Кагаяки",
+"cat": "polish",
+"unit": "шт",
+"price": 6000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Гармонайз А3.5Е",
+"cat": "rest",
+"unit": "шт",
+"price": 35000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Гейтцы/пьезо RD-VIDEA",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 39,
+"is_new": 1
+},
+{
+"name": "Гель глицериновый Liquid strip",
+"cat": "therapy",
+"unit": "шт",
+"price": 18500,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Головки алмазные полировачные RD",
+"cat": "polish",
+"unit": "шт",
+"price": 1500,
+"stock": 65,
+"is_new": 1
+},
+{
+"name": "Головки к слюноотсосу",
+"cat": "polish",
+"unit": "шт",
+"price": 2000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Головки цветные",
+"cat": "polish",
+"unit": "шт",
+"price": 1000,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Губка кровоостанавливающая 97*97*8",
+"cat": "surg",
+"unit": "шт",
+"price": 4000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Губки джн",
+"cat": "surg",
+"unit": "шт",
+"price": 5000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Гуттакат метал TM",
+"cat": "equip",
+"unit": "шт",
+"price": 30000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Гуттаперча BAR AYD",
+"cat": "endo",
+"unit": "шт",
+"price": 10000,
+"stock": 18,
+"is_new": 1
+},
+{
+"name": "Гуттаперча BAR RD",
+"cat": "endo",
+"unit": "шт",
+"price": 13000,
+"stock": 29,
+"is_new": 1
+},
+{
+"name": "Гуттаперча линейка JN",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Даклон мононить 6.0",
+"cat": "surg",
+"unit": "шт",
+"price": 1300,
+"stock": 12,
+"is_new": 1
+},
+{
+"name": "Делия септ мыло жидкое",
+"cat": "consum",
+"unit": "шт",
+"price": 6000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Дентин порошок",
+"cat": "therapy",
+"unit": "шт",
+"price": 2500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "ДентЛайт 5мл смола",
+"cat": "ortho",
+"unit": "шт",
+"price": 6500,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Держатель для фартука JN",
+"cat": "consum",
+"unit": "шт",
+"price": 1000,
+"stock": 15,
+"is_new": 1
+},
+{
+"name": "Детатрин зет",
+"cat": "prof",
+"unit": "шт",
+"price": 22000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Диск карбид кремния Н9556",
+"cat": "polish",
+"unit": "шт",
+"price": 1500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Диск полировочный карбид кремния Н9622",
+"cat": "polish",
+"unit": "шт",
+"price": 1500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Диски Кагаяки Hot",
+"cat": "polish",
+"unit": "шт",
+"price": 10000,
+"stock": 6,
+"is_new": 1
+},
+{
+"name": "Дырокол 129-100 Медента",
+"cat": "izol",
+"unit": "шт",
+"price": 25000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Дюльбак 1л",
+"cat": "consum",
+"unit": "шт",
+"price": 6500,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Дюльбак 5л",
+"cat": "consum",
+"unit": "шт",
+"price": 23500,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "ЕДПО 03-03",
+"cat": "consum",
+"unit": "шт",
+"price": 11000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Емкость контейнер малогаборитный 01/01",
+"cat": "consum",
+"unit": "шт",
+"price": 3500,
+"stock": 13,
+"is_new": 1
+},
+{
+"name": "Жидкий коффер Charm dam",
+"cat": "izol",
+"unit": "шт",
+"price": 3500,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Жидкость для сушки и обезжиривания",
+"cat": "therapy",
+"unit": "шт",
+"price": 4000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Зеркала родивые HR FRONT",
+"cat": "consum",
+"unit": "шт",
+"price": 4500,
+"stock": 57,
+"is_new": 1
+},
+{
+"name": "Зеркало для фото наборы JN",
+"cat": "bory",
+"unit": "шт",
+"price": 10000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Иглы C-K-Ject 12мм",
+"cat": "surg",
+"unit": "шт",
+"price": 3000,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Иглы C-K-Ject 25мм",
+"cat": "surg",
+"unit": "шт",
+"price": 3000,
+"stock": 12,
+"is_new": 1
+},
+{
+"name": "Иглы стоматoлогические 30 G 21mm",
+"cat": "surg",
+"unit": "шт",
+"price": 28,
+"stock": 800,
+"is_new": 1
+},
+{
+"name": "Индикатор зубных отложений Mira-2",
+"cat": "prof",
+"unit": "шт",
+"price": 7500,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Кальцесил паста-паста 13г+11г",
+"cat": "therapy",
+"unit": "шт",
+"price": 4000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Кальципульпин",
+"cat": "endo",
+"unit": "шт",
+"price": 4800,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Канюли зеленые 50шт.",
+"cat": "consum",
+"unit": "шт",
+"price": 5000,
+"stock": 36,
+"is_new": 1
+},
+{
+"name": "Кисточки из ворса JN",
+"cat": "rest",
+"unit": "шт",
+"price": 2500,
+"stock": 39,
+"is_new": 1
+},
+{
+"name": "Кисточки силикон",
+"cat": "rest",
+"unit": "шт",
+"price": 4500,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Кисточки силикон JN",
+"cat": "rest",
+"unit": "шт",
+"price": 2500,
+"stock": 27,
+"is_new": 1
+},
+{
+"name": "Клампы двойные Германия",
+"cat": "izol",
+"unit": "шт",
+"price": 55000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Клампы медента",
+"cat": "izol",
+"unit": "шт",
+"price": 5500,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Клампы набор 3.017",
+"cat": "izol",
+"unit": "шт",
+"price": 28000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Клампы одинарные Германия золото",
+"cat": "izol",
+"unit": "шт",
+"price": 35000,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Клампы одинарные Германия красные",
+"cat": "izol",
+"unit": "шт",
+"price": 25000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Клампы ТОР",
+"cat": "izol",
+"unit": "шт",
+"price": 4500,
+"stock": 218,
+"is_new": 1
+},
+{
+"name": "Клинья 1,875",
+"cat": "matrix",
+"unit": "шт",
+"price": 2500,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Клинья 1.811-812",
+"cat": "matrix",
+"unit": "шт",
+"price": 2500,
+"stock": 17,
+"is_new": 1
+},
+{
+"name": "Клинья эластик 1,808",
+"cat": "matrix",
+"unit": "шт",
+"price": 3000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Коллагеновые пластины Формадонт",
+"cat": "surg",
+"unit": "шт",
+"price": 6000,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Кольцо МД для премоляров (2.167Р) 1.167(4)",
+"cat": "matrix",
+"unit": "шт",
+"price": 13500,
+"stock": 12,
+"is_new": 1
+},
+{
+"name": "Кольцо с защитным силиконовым элементом 1.099C",
+"cat": "matrix",
+"unit": "шт",
+"price": 6000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Контейнер для аппликаторов",
+"cat": "rest",
+"unit": "шт",
+"price": 5000,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Конус карбид кремния W9277",
+"cat": "polish",
+"unit": "шт",
+"price": 1500,
+"stock": 30,
+"is_new": 1
+},
+{
+"name": "Коронки детские",
+"cat": "ortho",
+"unit": "шт",
+"price": 5000,
+"stock": 24,
+"is_new": 1
+},
+{
+"name": "Коронкосниматели JN",
+"cat": "ortho",
+"unit": "шт",
+"price": 10000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Лента стекловолоконная 5шт",
+"cat": "rest",
+"unit": "шт",
+"price": 29000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Ложки для фторирования JN",
+"cat": "prof",
+"unit": "шт",
+"price": 5000,
+"stock": 26,
+"is_new": 1
+},
+{
+"name": "Локтевой дозатор металлический",
+"cat": "consum",
+"unit": "шт",
+"price": 5000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Максцем Элит",
+"cat": "ortho",
+"unit": "шт",
+"price": 60000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Маска черная",
+"cat": "consum",
+"unit": "шт",
+"price": 18,
+"stock": 150,
+"is_new": 1
+},
+{
+"name": "Матрицедержатель 1.003",
+"cat": "matrix",
+"unit": "шт",
+"price": 3000,
+"stock": 14,
+"is_new": 1
+},
+{
+"name": "Матрицы 1.398",
+"cat": "matrix",
+"unit": "шт",
+"price": 12000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Матрицы 1.510",
+"cat": "matrix",
+"unit": "шт",
+"price": 4000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Матрицы-колпачки для детских зубов 1.912",
+"cat": "matrix",
+"unit": "шт",
+"price": 3500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Мембрана T Gen (20*30mm)",
+"cat": "surg",
+"unit": "шт",
+"price": 39500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Моделировачная смола Kerr",
+"cat": "ortho",
+"unit": "шт",
+"price": 33500,
+"stock": 26,
+"is_new": 1
+},
+{
+"name": "Мононить 5 0",
+"cat": "surg",
+"unit": "шт",
+"price": 1300,
+"stock": 46,
+"is_new": 1
+},
+{
+"name": "Набор дисков 1.600",
+"cat": "polish",
+"unit": "шт",
+"price": 5000,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Набор для фотопротокола новый черный",
+"cat": "consum",
+"unit": "шт",
+"price": 12000,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Набор полиров Jota 1899",
+"cat": "polish",
+"unit": "шт",
+"price": 25000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Набор полировочный Opti1Step 8000",
+"cat": "polish",
+"unit": "шт",
+"price": 35000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Набордля передних зубов 1.888",
+"cat": "matrix",
+"unit": "шт",
+"price": 9000,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Наконечник 20;1 AYD",
+"cat": "equip",
+"unit": "шт",
+"price": 99000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Наконечник СОХО 20:1 / 1:5",
+"cat": "equip",
+"unit": "шт",
+"price": 165000,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Насадки на гуттакат пластинка",
+"cat": "ortho",
+"unit": "шт",
+"price": 4500,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Насадки на эндоактиватор",
+"cat": "endo",
+"unit": "шт",
+"price": 6500,
+"stock": 18,
+"is_new": 1
+},
+{
+"name": "Насадки на эндоактиватор пластинки",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 29,
+"is_new": 1
+},
+{
+"name": "Насадки-кисточки Щербакова",
+"cat": "rest",
+"unit": "шт",
+"price": 12000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Нео спектра Е1",
+"cat": "rest",
+"unit": "шт",
+"price": 19000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Обтурационная система RD （ELITE FILL-E)",
+"cat": "equip",
+"unit": "шт",
+"price": 180000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "ОптиДам набор №5203",
+"cat": "izol",
+"unit": "шт",
+"price": 30000,
+"stock": 4,
+"is_new": 1
+},
+{
+"name": "Оптрагейты cheek retractor S,M",
+"cat": "izol",
+"unit": "шт",
+"price": null,
+"stock": 38,
+"is_new": 1
+},
+{
+"name": "Ормакит лайт С-силикон мажор",
+"cat": "ortho",
+"unit": "шт",
+"price": 20500,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Охлаждающий спрей Tilberg",
+"cat": "therapy",
+"unit": "шт",
+"price": 15000,
+"stock": 11,
+"is_new": 1
+},
+{
+"name": "Очки JN",
+"cat": "consum",
+"unit": "шт",
+"price": 2000,
+"stock": 142,
+"is_new": 1
+},
+{
+"name": "Палодент 100шт матрицы",
+"cat": "matrix",
+"unit": "шт",
+"price": 45000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Палодент 50шт матрицы",
+"cat": "matrix",
+"unit": "шт",
+"price": 45000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Паста Prophytec Prophylaxis 200гр",
+"cat": "prof",
+"unit": "шт",
+"price": 7000,
+"stock": 6,
+"is_new": 1
+},
+{
+"name": "Паста Альфа Про",
+"cat": "prof",
+"unit": "шт",
+"price": 7000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Паста шлифовальная Кагаяки kurin one",
+"cat": "polish",
+"unit": "шт",
+"price": 9000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Паста шлифовальная Кагаяки kurin two",
+"cat": "polish",
+"unit": "шт",
+"price": 9000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Переходник на сакшен JN",
+"cat": "consum",
+"unit": "шт",
+"price": 3000,
+"stock": 25,
+"is_new": 1
+},
+{
+"name": "Перфит Лайт боди",
+"cat": "ortho",
+"unit": "шт",
+"price": 12800,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Перфит путти-Perfit putty",
+"cat": "ortho",
+"unit": "шт",
+"price": 16000,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Перчатки MediOK L",
+"cat": "consum",
+"unit": "шт",
+"price": 2600,
+"stock": 10,
+"is_new": 1
+},
+{
+"name": "Перчатки хирур.стерильные 100 шт",
+"cat": "surg",
+"unit": "шт",
+"price": 13000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Печать ККД Германия",
+"cat": "consum",
+"unit": "шт",
+"price": 25000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Пинцет анатомический прямой",
+"cat": "instr",
+"unit": "шт",
+"price": null,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Пинцет зубной прямой",
+"cat": "instr",
+"unit": "шт",
+"price": 1500,
+"stock": 20,
+"is_new": 1
+},
+{
+"name": "Плагер RD",
+"cat": "endo",
+"unit": "шт",
+"price": 9000,
+"stock": 16,
+"is_new": 1
+},
+{
+"name": "Плагер горячий TM",
+"cat": "equip",
+"unit": "шт",
+"price": 30000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Платки Blossom",
+"cat": "consum",
+"unit": "шт",
+"price": 5500,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Платки Dental Formula",
+"cat": "consum",
+"unit": "шт",
+"price": null,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Платки Silk Blue медиум",
+"cat": "consum",
+"unit": "шт",
+"price": 9900,
+"stock": 22,
+"is_new": 1
+},
+{
+"name": "Платки коффердам heavy green",
+"cat": "izol",
+"unit": "шт",
+"price": 6500,
+"stock": 6,
+"is_new": 1
+},
+{
+"name": "Платки коффердам medium black",
+"cat": "izol",
+"unit": "шт",
+"price": 8000,
+"stock": 23,
+"is_new": 1
+},
+{
+"name": "Подставка для бориков круглые JN",
+"cat": "bory",
+"unit": "шт",
+"price": 3000,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Подставка для файлов (черные-красные) JN",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 16,
+"is_new": 1
+},
+{
+"name": "Полировачный набор Kit-A",
+"cat": "polish",
+"unit": "шт",
+"price": 9000,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Полировачный набор Kit-B",
+"cat": "polish",
+"unit": "шт",
+"price": 9000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Полировочная EVE набор оригинал",
+"cat": "polish",
+"unit": "шт",
+"price": 15000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Полировочный набор №2",
+"cat": "polish",
+"unit": "шт",
+"price": 6000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Полоски 1,051-1.052-1.050",
+"cat": "polish",
+"unit": "шт",
+"price": 1250,
+"stock": 19,
+"is_new": 1
+},
+{
+"name": "Полоски алмазные 2.151-2.152",
+"cat": "polish",
+"unit": "шт",
+"price": 3500,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Полоски алмазные среднезернистые",
+"cat": "polish",
+"unit": "шт",
+"price": 3500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Порошок Air n go",
+"cat": "prof",
+"unit": "шт",
+"price": 13000,
+"stock": 15,
+"is_new": 1
+},
+{
+"name": "Порошок Аэр-Клинз",
+"cat": "matrix",
+"unit": "шт",
+"price": 7500,
+"stock": 15,
+"is_new": 1
+},
+{
+"name": "Пробирка красная",
+"cat": "consum",
+"unit": "шт",
+"price": 100,
+"stock": 48,
+"is_new": 1
+},
+{
+"name": "Пробирки желтые",
+"cat": "consum",
+"unit": "шт",
+"price": 150,
+"stock": 49,
+"is_new": 1
+},
+{
+"name": "Пульпосептин",
+"cat": "therapy",
+"unit": "шт",
+"price": 13500,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Рамки для коффердам АКУ",
+"cat": "izol",
+"unit": "шт",
+"price": 4000,
+"stock": 102,
+"is_new": 1
+},
+{
+"name": "Ретрактор С (Indusbello)",
+"cat": "izol",
+"unit": "шт",
+"price": 3500,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Ретрактор С детский (Indusbello)",
+"cat": "izol",
+"unit": "шт",
+"price": 3500,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Ретримент файлы RD",
+"cat": "endo",
+"unit": "шт",
+"price": 7000,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Рулон 250*200 джн",
+"cat": "consum",
+"unit": "шт",
+"price": 36000,
+"stock": 13,
+"is_new": 1
+},
+{
+"name": "Рулон 50*200 новый",
+"cat": "consum",
+"unit": "шт",
+"price": 8800,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Рулон 75*200 новый",
+"cat": "consum",
+"unit": "шт",
+"price": 10500,
+"stock": 0,
+"is_new": 1
+},
+{
+"name": "Рулон Бауш ВК 61 62 63",
+"cat": "consum",
+"unit": "шт",
+"price": 9000,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Ручка для скальпеля Хвост Бобра",
+"cat": "surg",
+"unit": "шт",
+"price": 18000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Ручки для скальпеля JN",
+"cat": "surg",
+"unit": "шт",
+"price": 3000,
+"stock": 31,
+"is_new": 1
+},
+{
+"name": "Ручки от Виктора Щербакова",
+"cat": "instr",
+"unit": "шт",
+"price": 7000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Сакшены AYD стерильные 20шт.",
+"cat": "consum",
+"unit": "шт",
+"price": 6000,
+"stock": 23,
+"is_new": 1
+},
+{
+"name": "Сакшены штучно AYD",
+"cat": "consum",
+"unit": "шт",
+"price": 300,
+"stock": 265,
+"is_new": 1
+},
+{
+"name": "Сенситаб гель",
+"cat": "prof",
+"unit": "шт",
+"price": 6000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Скалинг 2шпр*2,5мл Омега",
+"cat": "prof",
+"unit": "упак",
+"price": 7000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Скальпель (Хвост Бобра)",
+"cat": "surg",
+"unit": "шт",
+"price": 6000,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Скальпельдержатель Polonus круговой",
+"cat": "surg",
+"unit": "шт",
+"price": 15000,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Стаканчики стекло JN",
+"cat": "consum",
+"unit": "шт",
+"price": 1000,
+"stock": 6,
+"is_new": 1
+},
+{
+"name": "Супергипс 3 Элит модель айвори",
+"cat": "ortho",
+"unit": "шт",
+"price": 8000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Супергипс Элит рок 3кг кремовый,песочно-коричневый",
+"cat": "ortho",
+"unit": "шт",
+"price": 13000,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Тетрасепт дез раствор для поверх/кожный антисептик 5л",
+"cat": "consum",
+"unit": "шт",
+"price": 8500,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Ультрасорб 5.0",
+"cat": "surg",
+"unit": "шт",
+"price": 2500,
+"stock": 64,
+"is_new": 1
+},
+{
+"name": "Фиссулайт белый",
+"cat": "prof",
+"unit": "шт",
+"price": 6500,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Фиссулайт колор синий 1 шпр",
+"cat": "prof",
+"unit": "шт",
+"price": 4000,
+"stock": 0,
+"is_new": 1
+},
+{
+"name": "Фотополимеризатор TM 1 sec,VRN",
+"cat": "equip",
+"unit": "шт",
+"price": 55000,
+"stock": 11,
+"is_new": 1
+},
+{
+"name": "Функцион - Function",
+"cat": "rest",
+"unit": "шт",
+"price": 60000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Хлоргексидин ШИВА 100 мл",
+"cat": "consum",
+"unit": "шт",
+"price": 2000,
+"stock": 10,
+"is_new": 1
+},
+{
+"name": "Цинкоксид эвгенол паста",
+"cat": "therapy",
+"unit": "шт",
+"price": 9000,
+"stock": 9,
+"is_new": 1
+},
+{
+"name": "Чехлы JN",
+"cat": "consum",
+"unit": "шт",
+"price": 4000,
+"stock": 35,
+"is_new": 1
+},
+{
+"name": "Чистота 1л",
+"cat": "consum",
+"unit": "шт",
+"price": 3500,
+"stock": 5,
+"is_new": 1
+},
+{
+"name": "Шаблон для раббердам Medenta",
+"cat": "izol",
+"unit": "шт",
+"price": 3500,
+"stock": 2,
+"is_new": 1
+},
+{
+"name": "Шапочка шлем пл 40 н/с",
+"cat": "consum",
+"unit": "шт",
+"price": null,
+"stock": 150,
+"is_new": 1
+},
+{
+"name": "Шлифовальный набор 1.020",
+"cat": "polish",
+"unit": "шт",
+"price": 6000,
+"stock": 10,
+"is_new": 1
+},
+{
+"name": "Шпатель цветной JN",
+"cat": "consum",
+"unit": "шт",
+"price": 800,
+"stock": 16,
+"is_new": 1
+},
+{
+"name": "Шприц для мта",
+"cat": "endo",
+"unit": "шт",
+"price": 9900,
+"stock": 1,
+"is_new": 1
+},
+{
+"name": "Штифты AYD",
+"cat": "endo",
+"unit": "шт",
+"price": 5000,
+"stock": 16,
+"is_new": 1
+},
+{
+"name": "Штрипсы бумажные Microdont",
+"cat": "polish",
+"unit": "шт",
+"price": 4000,
+"stock": 8,
+"is_new": 1
+},
+{
+"name": "Штрипсы метал.Microdont",
+"cat": "polish",
+"unit": "шт",
+"price": 3500,
+"stock": 13,
+"is_new": 1
+},
+{
+"name": "Щербет АПФ 500мл",
+"cat": "prof",
+"unit": "шт",
+"price": 15000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Щетка для чистки боров JN",
+"cat": "bory",
+"unit": "шт",
+"price": 3000,
+"stock": 12,
+"is_new": 1
+},
+{
+"name": "Щетки полировочные JN",
+"cat": "polish",
+"unit": "шт",
+"price": 150,
+"stock": 1541,
+"is_new": 1
+},
+{
+"name": "Щипцы для установки Медента 129-120",
+"cat": "izol",
+"unit": "шт",
+"price": 15000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Щипцы установочные 3.991",
+"cat": "izol",
+"unit": "шт",
+"price": 15000,
+"stock": 10,
+"is_new": 1
+},
+{
+"name": "Щипцы установочные 3.993",
+"cat": "izol",
+"unit": "шт",
+"price": 15000,
+"stock": 7,
+"is_new": 1
+},
+{
+"name": "Эндо Жи 1/2/4",
+"cat": "endo",
+"unit": "шт",
+"price": 2200,
+"stock": 19,
+"is_new": 1
+},
+{
+"name": "Эндоактиватор ТМ А3",
+"cat": "equip",
+"unit": "шт",
+"price": 65000,
+"stock": 3,
+"is_new": 1
+},
+{
+"name": "Эндолинейка JN",
+"cat": "endo",
+"unit": "шт",
+"price": 2000,
+"stock": 6,
+"is_new": 1
+},
+{
+"name": "Эндолинейка колибратор желто-синие",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 0,
+"is_new": 1
+},
+{
+"name": "Эндоолинейка синие желтые",
+"cat": "endo",
+"unit": "шт",
+"price": 3500,
+"stock": 16,
+"is_new": 1
+},
+{
+"name": "Led Curing Light Cicada",
+"cat": "equip",
+"unit": "шт",
+"price": 150000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Вакуумформер",
+"cat": "equip",
+"unit": "шт",
+"price": 65000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Головки светодиод",
+"cat": "equip",
+"unit": "шт",
+"price": 6000,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Дистиллятор (белый)",
+"cat": "equip",
+"unit": "шт",
+"price": 55000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Дистиллятор (серый)",
+"cat": "equip",
+"unit": "шт",
+"price": 60000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Мойка ультрозвуковая",
+"cat": "equip",
+"unit": "шт",
+"price": 65000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Обтурационная система СОХО",
+"cat": "equip",
+"unit": "шт",
+"price": 250000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Скалер RX-SL-A7",
+"cat": "equip",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Скалер UDS-L",
+"cat": "equip",
+"unit": "шт",
+"price": 86000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Скалер-ручки",
+"cat": "equip",
+"unit": "шт",
+"price": 18000,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Перчатки MediOK M",
+"cat": "consum",
+"unit": "шт",
+"price": 2600,
+"stock": 52,
+"is_new": 0
+},
+{
+"name": "Перчатки MediOK S",
+"cat": "consum",
+"unit": "шт",
+"price": 2600,
+"stock": 40,
+"is_new": 0
+},
+{
+"name": "Перчатки MediOK XL",
+"cat": "consum",
+"unit": "шт",
+"price": 1800,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Перчатки MediOK XS",
+"cat": "consum",
+"unit": "шт",
+"price": 2600,
+"stock": 34,
+"is_new": 0
+},
+{
+"name": "Перчатки Multi Glove М",
+"cat": "consum",
+"unit": "упак",
+"price": 9900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Перчатки Вего С",
+"cat": "consum",
+"unit": "шт",
+"price": 30,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Перчатки медиок черные М",
+"cat": "consum",
+"unit": "шт",
+"price": 1800,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Перчатки мультиглов 100шт",
+"cat": "consum",
+"unit": "шт",
+"price": 2200,
+"stock": 23,
+"is_new": 0
+},
+{
+"name": "Перчатки нитриловые неопудренные смотровые нестирильные SUPERSLIM-XL",
+"cat": "consum",
+"unit": "шт",
+"price": 12500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Luxatemp star",
+"cat": "ortho",
+"unit": "шт",
+"price": 66000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Core it набор",
+"cat": "rest",
+"unit": "шт",
+"price": 38000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "EsCom 100 (4грх8шпр)",
+"cat": "rest",
+"unit": "шт",
+"price": 49000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "EsCom 100 A1",
+"cat": "rest",
+"unit": "шт",
+"price": 9000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Estelite Asteria Syringe A1B",
+"cat": "rest",
+"unit": "шт",
+"price": 31900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Estelite Asteria Syringe A2B",
+"cat": "rest",
+"unit": "шт",
+"price": 31900,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Estelite Asteria Syringe A3B",
+"cat": "rest",
+"unit": "шт",
+"price": 31800,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Estelite Asteria Syringe WE/BL",
+"cat": "rest",
+"unit": "шт",
+"price": 31900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "ESTELITE COLOR DARK BROWN",
+"cat": "rest",
+"unit": "шт",
+"price": 26500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "ESTELITE QUICK A1",
+"cat": "rest",
+"unit": "шт",
+"price": 21900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "ESTELITE QUICK A2",
+"cat": "rest",
+"unit": "шт",
+"price": 21900,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "ESTELITE QUICK A3",
+"cat": "rest",
+"unit": "шт",
+"price": 21900,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "ESTELITE QUICK BW",
+"cat": "rest",
+"unit": "шт",
+"price": 21900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "ESTELITE QUICK OA1",
+"cat": "rest",
+"unit": "шт",
+"price": 21900,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "ESTELITE QUICK OPA2",
+"cat": "rest",
+"unit": "шт",
+"price": 21900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Megafill MH (6)",
+"cat": "rest",
+"unit": "шт",
+"price": 43000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Nexcomp Kit",
+"cat": "rest",
+"unit": "шт",
+"price": 35500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Nexcopm A1 композит шприц",
+"cat": "rest",
+"unit": "шт",
+"price": 6500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Nexcopm A2 композит шприц",
+"cat": "rest",
+"unit": "шт",
+"price": 5900,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Nexcopm A3 композит шприц",
+"cat": "rest",
+"unit": "шт",
+"price": 6500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Palfique Estelite А2",
+"cat": "rest",
+"unit": "шт",
+"price": 13000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Palfique Estelite А3",
+"cat": "rest",
+"unit": "шт",
+"price": 13000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Palfique Estelite ОА2",
+"cat": "rest",
+"unit": "шт",
+"price": 10500,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Palfique Estelite ОА3",
+"cat": "rest",
+"unit": "шт",
+"price": 10500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Prime Dent Composite Kit Chemical Cure х/о",
+"cat": "rest",
+"unit": "шт",
+"price": 12500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Prime Dent Composite Kit VLC Hybrid (7 шприцов) с/о",
+"cat": "rest",
+"unit": "шт",
+"price": 25500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Spectrum TPH 3 A1",
+"cat": "rest",
+"unit": "шт",
+"price": 20400,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Spectrum TPH 3 A2",
+"cat": "rest",
+"unit": "упак",
+"price": 20400,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Spectrum TPH 3 A3",
+"cat": "rest",
+"unit": "упак",
+"price": 20400,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Variolink Base Bleach/А1",
+"cat": "rest",
+"unit": "шт",
+"price": 20900,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Гармонайз A1D",
+"cat": "rest",
+"unit": "шт",
+"price": 33500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Гармонайз А1Е",
+"cat": "rest",
+"unit": "шт",
+"price": 33500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Гармонайз А2D",
+"cat": "rest",
+"unit": "шт",
+"price": 33500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Гармонайз А2Е",
+"cat": "rest",
+"unit": "шт",
+"price": 33500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Гармонайз А3D",
+"cat": "rest",
+"unit": "шт",
+"price": 35000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Гармонайз А3Е",
+"cat": "rest",
+"unit": "шт",
+"price": 35000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Каризма Smart 4g-А1",
+"cat": "rest",
+"unit": "шт",
+"price": 7500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Каризма Smart 4g-А3",
+"cat": "rest",
+"unit": "шт",
+"price": 7500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Каризма Smart 4гр А2",
+"cat": "rest",
+"unit": "шт",
+"price": 7500,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Набор Нео Спектра",
+"cat": "rest",
+"unit": "шт",
+"price": 100000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Нео Спектра А2",
+"cat": "rest",
+"unit": "упак",
+"price": 20400,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Нео Спектра А3",
+"cat": "rest",
+"unit": "упак",
+"price": 20400,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Fine Etch 5мл.",
+"cat": "rest",
+"unit": "шт",
+"price": 1650,
+"stock": 24,
+"is_new": 0
+},
+{
+"name": "ULTRA-ETCH ECOND REFILL протравка",
+"cat": "rest",
+"unit": "шт",
+"price": 58000,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Альвостаз-губка",
+"cat": "rest",
+"unit": "шт",
+"price": 9500,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Гемостаб",
+"cat": "rest",
+"unit": "шт",
+"price": 3300,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Травекс-37",
+"cat": "rest",
+"unit": "шт",
+"price": 5500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "I-EDTA 250ml",
+"cat": "endo",
+"unit": "шт",
+"price": 9900,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "OptraGate Small",
+"cat": "izol",
+"unit": "шт",
+"price": 900,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Аппликаторы",
+"cat": "rest",
+"unit": "шт",
+"price": 1200,
+"stock": 209,
+"is_new": 0
+},
+{
+"name": "Артикуляционная бумага полоска Бауш 40микрон",
+"cat": "polish",
+"unit": "шт",
+"price": 11000,
+"stock": 26,
+"is_new": 0
+},
+{
+"name": "Бахилы 16 мкрн",
+"cat": "consum",
+"unit": "шт",
+"price": 14,
+"stock": 1200,
+"is_new": 0
+},
+{
+"name": "Бахилы в коробке",
+"cat": "consum",
+"unit": "шт",
+"price": 20,
+"stock": 2700,
+"is_new": 0
+},
+{
+"name": "Бутылка 1 л",
+"cat": "consum",
+"unit": "шт",
+"price": 5000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Воск базисный Стома 500гр",
+"cat": "ortho",
+"unit": "шт",
+"price": 6000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Головки эластичные Siliflex(CK16)пламя М",
+"cat": "polish",
+"unit": "шт",
+"price": 750,
+"stock": 140,
+"is_new": 0
+},
+{
+"name": "Девит С",
+"cat": "therapy",
+"unit": "шт",
+"price": 1800,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Дезинфицирующие салфетки Тетрасепт Аква,Ника",
+"cat": "consum",
+"unit": "шт",
+"price": 7500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Диски для финишной обработки Enhance Finishing Discs №30",
+"cat": "polish",
+"unit": "шт",
+"price": 1650,
+"stock": 55,
+"is_new": 0
+},
+{
+"name": "Зеркало для пациентов JN",
+"cat": "consum",
+"unit": "шт",
+"price": 2000,
+"stock": 111,
+"is_new": 0
+},
+{
+"name": "Зеркалодержатель (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 15000,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Игла бабочка",
+"cat": "surg",
+"unit": "шт",
+"price": 150,
+"stock": 100,
+"is_new": 0
+},
+{
+"name": "Имплант OB",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Канюли розовые",
+"cat": "consum",
+"unit": "шт",
+"price": 5000,
+"stock": 33,
+"is_new": 0
+},
+{
+"name": "КБУ 10 л",
+"cat": "consum",
+"unit": "шт",
+"price": 350,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "КБУ 5 л",
+"cat": "consum",
+"unit": "шт",
+"price": 270,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Кисти для моделирования",
+"cat": "ortho",
+"unit": "шт",
+"price": 5500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Клинстенд AYD",
+"cat": "matrix",
+"unit": "шт",
+"price": 3000,
+"stock": 39,
+"is_new": 0
+},
+{
+"name": "Контейнер для валиков цветные",
+"cat": "consum",
+"unit": "шт",
+"price": 3500,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Контрастеры №4 (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 9500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Контрастеры №5 (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 9500,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Контрастеры №7 (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 9500,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Контрастеры №8 (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 9500,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Контрастеры для взрослых (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 9500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Контрастеры для детей (Indusbello)",
+"cat": "consum",
+"unit": "шт",
+"price": 9500,
+"stock": 15,
+"is_new": 0
+},
+{
+"name": "Конусы для финишной обработки Enhance Finishing Points №30",
+"cat": "polish",
+"unit": "шт",
+"price": 1650,
+"stock": 90,
+"is_new": 0
+},
+{
+"name": "Масло сервисное LUBRICANT 500 ml",
+"cat": "consum",
+"unit": "шт",
+"price": 6500,
+"stock": 26,
+"is_new": 0
+},
+{
+"name": "Накусочные блоки AYD",
+"cat": "consum",
+"unit": "шт",
+"price": 2000,
+"stock": 123,
+"is_new": 0
+},
+{
+"name": "Насадки желтые 100шт.",
+"cat": "consum",
+"unit": "упак",
+"price": 3000,
+"stock": 128,
+"is_new": 0
+},
+{
+"name": "Оптрагейт REGULAR",
+"cat": "izol",
+"unit": "шт",
+"price": 1200,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Оптрагейт SMALL",
+"cat": "izol",
+"unit": "шт",
+"price": 1200,
+"stock": 206,
+"is_new": 0
+},
+{
+"name": "Органайзер для боров (Indusbello)",
+"cat": "bory",
+"unit": "шт",
+"price": 1900,
+"stock": 56,
+"is_new": 0
+},
+{
+"name": "Очки защитные красные",
+"cat": "consum",
+"unit": "шт",
+"price": 3000,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Пластины для кап 1MM (Indusbello)",
+"cat": "ortho",
+"unit": "шт",
+"price": 9900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Пленка AYD-JN",
+"cat": "consum",
+"unit": "шт",
+"price": 5000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Поли панель 120*100мм",
+"cat": "consum",
+"unit": "шт",
+"price": 2200,
+"stock": 26,
+"is_new": 0
+},
+{
+"name": "Поли панель 120*200мм",
+"cat": "consum",
+"unit": "шт",
+"price": 3200,
+"stock": 42,
+"is_new": 0
+},
+{
+"name": "Поли панель 60*90мм",
+"cat": "consum",
+"unit": "шт",
+"price": 1500,
+"stock": 21,
+"is_new": 0
+},
+{
+"name": "Полоски (1.055)",
+"cat": "polish",
+"unit": "шт",
+"price": 2500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Полоски шлифовальные/ для предварительного шлифования 50шт (1.053)",
+"cat": "polish",
+"unit": "шт",
+"price": 1500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Простыня 200*80",
+"cat": "consum",
+"unit": "шт",
+"price": 280,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "Простыня хирур. 70*80",
+"cat": "surg",
+"unit": "шт",
+"price": 350,
+"stock": 75,
+"is_new": 0
+},
+{
+"name": "Пульпоэкстракторы",
+"cat": "endo",
+"unit": "шт",
+"price": 3900,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Ретрактор FR (FRONTAL RETRACTOR EXPANDEX) (Indusbello)",
+"cat": "izol",
+"unit": "шт",
+"price": 3500,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Ретракционная нить Sure Code 0",
+"cat": "ortho",
+"unit": "шт",
+"price": 4400,
+"stock": 24,
+"is_new": 0
+},
+{
+"name": "Ретракционная нить Sure Code 00",
+"cat": "ortho",
+"unit": "шт",
+"price": 4400,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Ретракционная нить Sure Code 000",
+"cat": "ortho",
+"unit": "шт",
+"price": 4400,
+"stock": 15,
+"is_new": 0
+},
+{
+"name": "Рулон 100*200",
+"cat": "consum",
+"unit": "шт",
+"price": 14300,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Рулон 75*200 джн",
+"cat": "consum",
+"unit": "шт",
+"price": 12700,
+"stock": 48,
+"is_new": 0
+},
+{
+"name": "Салфетки Евронда",
+"cat": "consum",
+"unit": "упак",
+"price": 1850,
+"stock": 76,
+"is_new": 0
+},
+{
+"name": "Салфетки ламинированные Standart 33*45",
+"cat": "consum",
+"unit": "шт",
+"price": 14,
+"stock": 2500,
+"is_new": 0
+},
+{
+"name": "Салфетки сухие №300",
+"cat": "consum",
+"unit": "шт",
+"price": 3000,
+"stock": 19,
+"is_new": 0
+},
+{
+"name": "Слюноотсосы Евронда",
+"cat": "consum",
+"unit": "шт",
+"price": 1850,
+"stock": 169,
+"is_new": 0
+},
+{
+"name": "Соко файлы ассорти",
+"cat": "endo",
+"unit": "шт",
+"price": 8000,
+"stock": 668,
+"is_new": 0
+},
+{
+"name": "Спрей окклюзионный зеленый синий",
+"cat": "ortho",
+"unit": "шт",
+"price": 8000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Супергипс \"Альфа Рок\"4 тип бежевый",
+"cat": "ortho",
+"unit": "шт",
+"price": 9000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Счетчик эндо желтые 100шт. Кагаяки",
+"cat": "endo",
+"unit": "упак",
+"price": 9000,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Халат нестерильный",
+"cat": "consum",
+"unit": "шт",
+"price": 350,
+"stock": 210,
+"is_new": 0
+},
+{
+"name": "Халаты стерильные",
+"cat": "consum",
+"unit": "шт",
+"price": 750,
+"stock": 49,
+"is_new": 0
+},
+{
+"name": "Чашка петри из 4-х секций",
+"cat": "consum",
+"unit": "шт",
+"price": 5800,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Чашки для финишной обработки Enhance Finishing Cups №30",
+"cat": "polish",
+"unit": "шт",
+"price": 1650,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Шапочка-берет",
+"cat": "consum",
+"unit": "шт",
+"price": 16,
+"stock": 900,
+"is_new": 0
+},
+{
+"name": "Шкала VITA",
+"cat": "ortho",
+"unit": "шт",
+"price": 8000,
+"stock": 18,
+"is_new": 0
+},
+{
+"name": "Штифт внутриканальный L1, L2,L3,М2",
+"cat": "endo",
+"unit": "шт",
+"price": 1000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Штифты стекловолоконные ассорти",
+"cat": "endo",
+"unit": "упак",
+"price": 7000,
+"stock": 20,
+"is_new": 0
+},
+{
+"name": "Щетка коза",
+"cat": "polish",
+"unit": "шт",
+"price": 500,
+"stock": 306,
+"is_new": 0
+},
+{
+"name": "Эндолинейка калибровачная",
+"cat": "endo",
+"unit": "шт",
+"price": 7000,
+"stock": 98,
+"is_new": 0
+},
+{
+"name": "Клампы KSK Dentech",
+"cat": "izol",
+"unit": "шт",
+"price": 9900,
+"stock": 107,
+"is_new": 0
+},
+{
+"name": "Gates drills 28 mm",
+"cat": "endo",
+"unit": "шт",
+"price": 2800,
+"stock": 53,
+"is_new": 0
+},
+{
+"name": "Gates Glidden 1",
+"cat": "endo",
+"unit": "шт",
+"price": 6000,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "H File 15-40",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "H-file 25 mm 06",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 39,
+"is_new": 0
+},
+{
+"name": "H-file 25 mm 08",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 14,
+"is_new": 0
+},
+{
+"name": "H-file 25 mm 15",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 18,
+"is_new": 0
+},
+{
+"name": "H-file 31mm 045-080",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 38,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 06",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 28,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 08",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 23,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 10",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 15,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 15",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 35,
+"is_new": 0
+},
+{
+"name": "K-File 25 mm 15-40",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 57,
+"is_new": 0
+},
+{
+"name": "K-File 25 mm 15-40 ready steel",
+"cat": "endo",
+"unit": "шт",
+"price": 7100,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 20",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 28,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 25",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 25,
+"is_new": 0
+},
+{
+"name": "K-file 25 mm 30",
+"cat": "endo",
+"unit": "упак",
+"price": 2400,
+"stock": 40,
+"is_new": 0
+},
+{
+"name": "K-file 31mm 045-080",
+"cat": "endo",
+"unit": "шт",
+"price": 2300,
+"stock": 27,
+"is_new": 0
+},
+{
+"name": "K-file 31mm 15",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 30,
+"is_new": 0
+},
+{
+"name": "Paste fillers каналонаполнитель",
+"cat": "endo",
+"unit": "шт",
+"price": 4000,
+"stock": 15,
+"is_new": 0
+},
+{
+"name": "Proendo H-file 25mm (40)",
+"cat": "endo",
+"unit": "шт",
+"price": 2400,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Spreaders 15",
+"cat": "endo",
+"unit": "шт",
+"price": 2500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Spreaders 20",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Spreaders 25",
+"cat": "endo",
+"unit": "шт",
+"price": 3000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Spreaders assorti",
+"cat": "endo",
+"unit": "шт",
+"price": 2800,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Каналонаполнитель угловой",
+"cat": "endo",
+"unit": "шт",
+"price": 1000,
+"stock": 93,
+"is_new": 0
+},
+{
+"name": "Протайпер Seq base",
+"cat": "endo",
+"unit": "шт",
+"price": 30000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Протайпер Голд S1-SX",
+"cat": "endo",
+"unit": "шт",
+"price": 30000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Протайперы Next x1-х3 21",
+"cat": "endo",
+"unit": "шт",
+"price": 26000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Протайперы Next x1-х3 25",
+"cat": "endo",
+"unit": "шт",
+"price": 29000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Файлы eighteetth",
+"cat": "endo",
+"unit": "шт",
+"price": 7000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Викрил 3,0",
+"cat": "surg",
+"unit": "шт",
+"price": 2500,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Губка коллагеновая 10*10мм Альвокон",
+"cat": "surg",
+"unit": "упак",
+"price": 6000,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Колапол КП",
+"cat": "surg",
+"unit": "шт",
+"price": 16000,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Скальпель одноразовый №10",
+"cat": "surg",
+"unit": "шт",
+"price": 15,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Ультрасорб 4.0",
+"cat": "surg",
+"unit": "шт",
+"price": 2500,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "C-Cement Flow № 000413",
+"cat": "ortho",
+"unit": "шт",
+"price": 25000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Implantlink Semi Forte",
+"cat": "ortho",
+"unit": "шт",
+"price": 35500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "KETAC CEM",
+"cat": "ortho",
+"unit": "шт",
+"price": 28500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "KETAC MOLAR EASYMIX",
+"cat": "ortho",
+"unit": "шт",
+"price": 32000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "NETC -цемент для временной фиксации",
+"cat": "ortho",
+"unit": "шт",
+"price": 6500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Мегафикс цемент",
+"cat": "ortho",
+"unit": "шт",
+"price": 9500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Уницем",
+"cat": "ortho",
+"unit": "шт",
+"price": 3500,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Фуджи 1",
+"cat": "ortho",
+"unit": "шт",
+"price": 55000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Фуджи IX GP A3",
+"cat": "ortho",
+"unit": "шт",
+"price": 39900,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Цемент RELYX U200 самоад.композ.рефилл оттенка",
+"cat": "ortho",
+"unit": "шт",
+"price": 89000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Цемион А2",
+"cat": "ortho",
+"unit": "шт",
+"price": 8000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Цемион Ф",
+"cat": "ortho",
+"unit": "шт",
+"price": 6500,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "ENAMELAST по шпр.",
+"cat": "prof",
+"unit": "шт",
+"price": 4500,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "OPALESCENCE BOOST система клинического отбеливания зубов",
+"cat": "prof",
+"unit": "шт",
+"price": 60000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Opalescence ENDO по шпр.",
+"cat": "prof",
+"unit": "шт",
+"price": 26000,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "OPALESCENCE GO 6% MINT",
+"cat": "prof",
+"unit": "шт",
+"price": 47000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "OPALESCENCE GO 6% MINT смолл",
+"cat": "prof",
+"unit": "упак",
+"price": 30000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Ultracal шпр",
+"cat": "prof",
+"unit": "шт",
+"price": 4750,
+"stock": 54,
+"is_new": 0
+},
+{
+"name": "Ultraez шпр.",
+"cat": "prof",
+"unit": "шт",
+"price": 7000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "ViscoStat Econo Refill по шпр.",
+"cat": "prof",
+"unit": "шт",
+"price": 4500,
+"stock": 35,
+"is_new": 0
+},
+{
+"name": "Полировочная EVE",
+"cat": "prof",
+"unit": "шт",
+"price": 6500,
+"stock": 28,
+"is_new": 0
+},
+{
+"name": "Универсалный дентинный герметик/домашнее отбеливание 10%",
+"cat": "prof",
+"unit": "шт",
+"price": 44000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Универсалный дентинный герметик/домашнее отбеливание 15%",
+"cat": "prof",
+"unit": "шт",
+"price": 44000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Щетки( головки) на прямой наконечник головки Dendia",
+"cat": "prof",
+"unit": "шт",
+"price": 1500,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Викрил 4.0",
+"cat": "surg",
+"unit": "шт",
+"price": 2800,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Викрил 5.0",
+"cat": "surg",
+"unit": "шт",
+"price": 3000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Кетгут 3.0",
+"cat": "surg",
+"unit": "шт",
+"price": 1000,
+"stock": 26,
+"is_new": 0
+},
+{
+"name": "Кетгут 4.0",
+"cat": "surg",
+"unit": "шт",
+"price": 1000,
+"stock": 36,
+"is_new": 0
+},
+{
+"name": "Кетгут 5.0",
+"cat": "surg",
+"unit": "шт",
+"price": 900,
+"stock": 36,
+"is_new": 0
+},
+{
+"name": "ПГА 4.0",
+"cat": "surg",
+"unit": "шт",
+"price": 900,
+"stock": 70,
+"is_new": 0
+},
+{
+"name": "Пролен 4.0",
+"cat": "surg",
+"unit": "шт",
+"price": 3000,
+"stock": 30,
+"is_new": 0
+},
+{
+"name": "Пролен 5.0",
+"cat": "surg",
+"unit": "шт",
+"price": 4500,
+"stock": 23,
+"is_new": 0
+},
+{
+"name": "Dentsply Стомат.универс.композитный материал NEO SPECTRA ST EFFECTS (D1) SYR №025003",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Dentsply Стомат.универс.композитный материал NEO SPECTRA ST EFFECTS (D3) SYR №025003",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Викрол 4,0",
+"cat": "surg",
+"unit": "шт",
+"price": 1100,
+"stock": 33,
+"is_new": 0
+},
+{
+"name": "Викрол 5,0",
+"cat": "surg",
+"unit": "шт",
+"price": 1500,
+"stock": 33,
+"is_new": 0
+},
+{
+"name": "Канал Мта 5 пробирок",
+"cat": "surg",
+"unit": "шт",
+"price": 12500,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Микроволновая печь MIDEA MM 7P012 LV White",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Обтурационная система RD （ELITE FILL-P）",
+"cat": "surg",
+"unit": "шт",
+"price": 130000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Полировачный набор головки ассорти RD",
+"cat": "surg",
+"unit": "шт",
+"price": 6500,
+"stock": 24,
+"is_new": 0
+},
+{
+"name": "Протейперы RD",
+"cat": "surg",
+"unit": "шт",
+"price": 8000,
+"stock": 334,
+"is_new": 0
+},
+{
+"name": "Сил Ит- Seal it",
+"cat": "surg",
+"unit": "шт",
+"price": 1596,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Тележка гидравлическая ШАНХАЙ Yud 2000кг 550мм синий",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Фильтр масляный двигателя CHANGAN UNI-K",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Фотополимеризатор RD RQ6",
+"cat": "surg",
+"unit": "шт",
+"price": 35000,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Электрочайник",
+"cat": "surg",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Any-etch 5 шт",
+"cat": "rest",
+"unit": "шт",
+"price": 6000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "One fill putty",
+"cat": "rest",
+"unit": "шт",
+"price": null,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "OPALDAM жидкий кофердам (шпр)",
+"cat": "izol",
+"unit": "шт",
+"price": 7500,
+"stock": 13,
+"is_new": 0
+},
+{
+"name": "Opalustre (шпр)",
+"cat": "prof",
+"unit": "шт",
+"price": 28000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Ultrablend plus",
+"cat": "rest",
+"unit": "шт",
+"price": 15000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Артикуляционная бумага Бауш ВК 28 черно-красная 12мкр",
+"cat": "ortho",
+"unit": "шт",
+"price": 13000,
+"stock": 5,
+"is_new": 0
+},
+{
+"name": "Артикуляционная бумага Турция 80мкр(подкова)",
+"cat": "ortho",
+"unit": "шт",
+"price": 4000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Ведро (Емкость для утилизации острого инструментария 3л желтая )",
+"cat": "consum",
+"unit": "шт",
+"price": null,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Ведро (Емкость для утилизации острого инструментария 6л желтая )",
+"cat": "consum",
+"unit": "шт",
+"price": 1000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Гармонайз шприц дентин XL2",
+"cat": "rest",
+"unit": "шт",
+"price": 35000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Гигрометр",
+"cat": "consum",
+"unit": "шт",
+"price": 10000,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Гуттапласт (13мл) Омега",
+"cat": "endo",
+"unit": "шт",
+"price": 6500,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Жидкий кофф Dentto dam шпр",
+"cat": "izol",
+"unit": "шт",
+"price": 3800,
+"stock": 8,
+"is_new": 0
+},
+{
+"name": "Канал МТА (3 микропробирки)",
+"cat": "endo",
+"unit": "шт",
+"price": 9000,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Канюли коричневые",
+"cat": "consum",
+"unit": "шт",
+"price": 5000,
+"stock": 23,
+"is_new": 0
+},
+{
+"name": "Клин полиш паста",
+"cat": "polish",
+"unit": "шт",
+"price": 12000,
+"stock": 16,
+"is_new": 0
+},
+{
+"name": "Колапол КП 20 шт",
+"cat": "surg",
+"unit": "шт",
+"price": 27000,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Нео Спектра D1",
+"cat": "rest",
+"unit": "шт",
+"price": 20400,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Нео Спектра D3",
+"cat": "rest",
+"unit": "шт",
+"price": 20400,
+"stock": 1,
+"is_new": 0
+},
+{
+"name": "Оптибонд ФЛ",
+"cat": "rest",
+"unit": "шт",
+"price": 80600,
+"stock": 18,
+"is_new": 0
+},
+{
+"name": "Оптра Гейт (Junior)",
+"cat": "izol",
+"unit": "шт",
+"price": 1200,
+"stock": 43,
+"is_new": 0
+},
+{
+"name": "Пинцет зубной изогнутый 147*0.8",
+"cat": "instr",
+"unit": "шт",
+"price": 1800,
+"stock": 25,
+"is_new": 0
+},
+{
+"name": "Платки коффердам Medium Sanctuary dental dam 6*6",
+"cat": "izol",
+"unit": "шт",
+"price": 7900,
+"stock": 9,
+"is_new": 0
+},
+{
+"name": "Прокладки абсорбирующие зеркальные Нео Драйс -Neo Drys",
+"cat": "ortho",
+"unit": "шт",
+"price": 16500,
+"stock": 3,
+"is_new": 0
+},
+{
+"name": "Пролен 6.0",
+"cat": "surg",
+"unit": "шт",
+"price": 4500,
+"stock": 36,
+"is_new": 0
+},
+{
+"name": "Простыни в рулоне плотные 40 мкм",
+"cat": "consum",
+"unit": "шт",
+"price": 12000,
+"stock": 2,
+"is_new": 0
+},
+{
+"name": "Рамка для коффердама 3.402В",
+"cat": "izol",
+"unit": "шт",
+"price": 4500,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Рентген аппарат с визиографом Eighteeth",
+"cat": "equip",
+"unit": "шт",
+"price": null,
+"stock": 0,
+"is_new": 0
+},
+{
+"name": "Слюноотсосы Россия",
+"cat": "consum",
+"unit": "упак",
+"price": 1800,
+"stock": 7,
+"is_new": 0
+},
+{
+"name": "Супер полиш паста",
+"cat": "polish",
+"unit": "шт",
+"price": 12000,
+"stock": 11,
+"is_new": 0
+},
+{
+"name": "Темп Бонд -Temp Bond NE",
+"cat": "ortho",
+"unit": "шт",
+"price": 20000,
+"stock": 4,
+"is_new": 0
+},
+{
+"name": "Триоксидент 10 пакетиков по 0.5г (ВладМиВа )",
+"cat": "endo",
+"unit": "шт",
+"price": 12500,
+"stock": 6,
+"is_new": 0
+},
+{
+"name": "Фторлак прозрачный (13мл) Омега",
+"cat": "prof",
+"unit": "шт",
+"price": 6500,
+"stock": 10,
+"is_new": 0
+},
+{
+"name": "Шпатель для замешивания альгетивных масс и гипса",
+"cat": "ortho",
+"unit": "шт",
+"price": 1000,
+"stock": 12,
+"is_new": 0
+}
+]

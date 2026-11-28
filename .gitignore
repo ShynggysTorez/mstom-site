@@ -1,0 +1,14 @@
+# Настройки с паролями — только на сервере (создаёт GitHub Actions)
+public/inc/config.php
+
+# Фото товаров загружаются через админку прямо на сервер
+public/uploads/*
+!public/uploads/.htaccess
+!public/uploads/.gitkeep
+
+# Локальная база для проверки
+data/
+*.sqlite
+
+.DS_Store
+.ftp-deploy-sync-state.json
