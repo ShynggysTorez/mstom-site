@@ -96,9 +96,7 @@ if (CSRF) {
     $('#edDel').hidden = !id;
     const opt = Object.entries(CATS).map(([k, v]) => `<option value="${k}"${k === cur.cat ? ' selected' : ''}>${esc(v[0])}</option>`).join('');
     $('#edForm').innerHTML = `
-      <div class="edpic"><span class="thumb" id="edImg">${cur.img ? `<img src="${esc(cur.img)}" alt="">` : ICO}</span>
-        <div><label class="add" style="display:inline-grid;place-items:center;padding:0 16px;height:44px;cursor:pointer;color:#fff">${cur.img ? 'Заменить фото' : 'Добавить фото'}<input type="file" accept="image/*" id="edFile" hidden></label>
-        ${cur.img ? '<button type="button" class="big sec" id="edPhotoDel" style="height:40px;margin-top:8px;padding:0 14px;font-size:14px">Удалить фото</button>' : ''}<p class="note">${id ? 'Фото сжимается автоматически.' : 'Фото можно добавить после первого сохранения.'}</p></div></div>
+      <div class="gal" id="edGal">${galHtml()}</div>
       <label for="e_ru">Название - русский *</label><input id="e_ru" name="name_ru" value="${esc(cur.name_ru)}" required>
       <div class="row2"><div><label for="e_kz">Атауы - қазақша</label><input id="e_kz" name="name_kz" value="${esc(cur.name_kz)}"></div>
       <div><label for="e_en">Name - English</label><input id="e_en" name="name_en" value="${esc(cur.name_en)}"></div></div>
@@ -136,36 +134,59 @@ if (CSRF) {
     try { await api('product_delete', { id: cur.id }); toast('Товар удален'); $('#ed').classList.remove('open'); loadProducts(); } catch (err) { toast(err.message); }
   };
 
-  // Удаление фото
+  /* ---------- Фото товара: до 10 штук, первое главное ---------- */
+  const MAXP = 10;
+  function galHtml() {
+    const imgs = cur.imgs || [];
+    if (!cur.id) return '<p class="note">Фото можно добавить после первого сохранения товара.</p>';
+    const tiles = imgs.map((src, i) => `<div class="gp${i ? '' : ' main'}" data-src="${esc(src)}"><img src="${esc(src)}" alt="">
+      ${i ? '<button type="button" class="gbtn gstar" data-act="main" title="Сделать главным">★</button>' : '<span class="gmain">Главное</span>'}
+      <button type="button" class="gbtn gdel" data-act="del" title="Удалить фото">×</button>
+      ${i > 1 ? '<button type="button" class="gbtn gl" data-act="left" title="Сдвинуть левее">‹</button>' : ''}${i && i < imgs.length - 1 ? '<button type="button" class="gbtn gr" data-act="right" title="Сдвинуть правее">›</button>' : ''}</div>`).join('');
+    const add = imgs.length < MAXP ? `<label class="gp gadd"><span class="gplus">+</span><b>Добавить фото</b><small>${imgs.length} из ${MAXP}</small><input type="file" accept="image/*" id="edFile" multiple hidden></label>` : '';
+    return `<div class="gl0">${tiles}${add}</div><p class="note">До ${MAXP} фото, можно ни одного. Первое фото главное, оно в каталоге. ★ сделать главным, × удалить, ‹ › поменять порядок. Фото сжимаются автоматически.</p>`;
+  }
+  function setImgs(j) {
+    cur.imgs = j.imgs || []; cur.img = j.img || null;
+    const p = P.find(x => x.id === cur.id); if (p) { p.imgs = cur.imgs; p.img = cur.img; }
+    $('#edGal').innerHTML = galHtml();
+    renderList();
+  }
   $('#edForm').addEventListener('click', async e => {
-    if (e.target.id !== 'edPhotoDel' || !cur.id) return;
-    if (!confirm('Удалить фото у товара «' + cur.name_ru + '»?')) return;
+    const btn = e.target.closest('.gbtn'); if (!btn || !cur.id) return;
+    e.preventDefault();
+    const src = btn.closest('.gp').dataset.src, act = btn.dataset.act;
+    const imgs = [...(cur.imgs || [])], i = imgs.indexOf(src);
     try {
-      await api('photo_delete', { id: cur.id });
-      cur.img = null;
-      const p = P.find(x => x.id === cur.id); if (p) p.img = null;
-      renderList();
-      openEd(cur.id);
-      toast('Фото удалено');
+      if (act === 'del') {
+        if (!confirm('Удалить это фото у товара «' + cur.name_ru + '»?')) return;
+        setImgs(await api('photo_delete', { id: cur.id, img: src })); toast('Фото удалено'); return;
+      }
+      if (act === 'main') { imgs.splice(i, 1); imgs.unshift(src); }
+      if (act === 'left' && i > 0) [imgs[i - 1], imgs[i]] = [imgs[i], imgs[i - 1]];
+      if (act === 'right' && i < imgs.length - 1) [imgs[i + 1], imgs[i]] = [imgs[i], imgs[i + 1]];
+      setImgs(await api('photo_order', { id: cur.id, imgs }));
+      toast(act === 'main' ? 'Главное фото выбрано' : 'Порядок изменен');
     } catch (err) { toast(err.message); }
   });
 
-  // Загрузка фото: сжимаем в браузере до 1200 px, отправляем на сервер
+  // Загрузка фото: можно выбрать сразу несколько. Сжимаем в браузере до 1200 px
   $('#edForm').addEventListener('change', async e => {
     if (e.target.id !== 'edFile') return;
-    const file = e.target.files[0]; if (!file || !cur.id) return;
-    try {
-      const blob = await shrink(file, 1200);
-      const fd = new FormData();
-      fd.append('id', cur.id);
-      fd.append('file', blob, 'photo.' + (blob.type === 'image/webp' ? 'webp' : 'jpg'));
-      const j = await api('upload', fd, true);
-      cur.img = j.img;
-      $('#edImg').innerHTML = `<img src="${esc(j.img)}" alt="">`;
-      const p = P.find(x => x.id === cur.id); if (p) p.img = j.img;
-      renderList();
-      toast('Фото загружено');
-    } catch (err) { toast(err.message); }
+    const files = [...e.target.files]; if (!files.length || !cur.id) return;
+    const free = MAXP - (cur.imgs || []).length;
+    if (files.length > free) toast(`Можно добавить еще ${free} фото, лишние пропущены`);
+    let ok = 0;
+    for (const file of files.slice(0, free)) {
+      try {
+        const blob = await shrink(file, 1200);
+        const fd = new FormData();
+        fd.append('id', cur.id);
+        fd.append('file', blob, 'photo.' + (blob.type === 'image/webp' ? 'webp' : 'jpg'));
+        setImgs(await api('upload', fd, true)); ok++;
+      } catch (err) { toast(err.message); }
+    }
+    if (ok) toast(ok === 1 ? 'Фото загружено' : `Загружено фото: ${ok}`);
   });
   function shrink(file, max) {
     return new Promise((ok, no) => {

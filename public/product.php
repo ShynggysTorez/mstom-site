@@ -37,7 +37,8 @@ $ld = [
     'url' => "$url/p/$id",
     'description' => $desc ?: $name,
 ];
-if ($p['img']) $ld['image'] = $url . $p['img'];
+$gal = product_imgs($p);
+if ($gal) $ld['image'] = array_map(fn($x) => $url . $x, $gal);
 if ($price !== null) {
     $ld['offers'] = [
         '@type' => 'Offer',
@@ -69,6 +70,9 @@ header('Content-Type: text/html; charset=utf-8');
 .pp .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
 .pp .pic{aspect-ratio:1;border-radius:20px;background:var(--pri2);display:grid;place-items:center;overflow:hidden}
 .pp .pic img{width:100%;height:100%;object-fit:contain}
+.pth{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.pth button{flex:0 0 64px;height:64px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:#fff;opacity:.7}
+.pth button.on{border-color:#1b2f6b;opacity:1}.pth img{width:100%;height:100%;object-fit:cover;display:block}
 .pp .pic svg{width:40%;color:var(--pri)}
 .pp h1{font-size:clamp(24px,3.4vw,36px);margin:6px 0 12px}
 .pp .price{font-size:32px;font-weight:800;margin:6px 0}
@@ -84,7 +88,7 @@ header('Content-Type: text/html; charset=utf-8');
 <main class="pp">
 <p><a href="/?lang=<?= e($lang) ?>" class="note"><?= e($T['back']) ?></a></p>
 <div class="grid2">
-<div class="pic"><?php if ($p['img']): ?><img src="<?= e($p['img']) ?>" alt="<?= e($name) ?>"><?php else: ?><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 9c2-3 4-1 7-1s5-2 7 1-1 11-3 11-2-5-4-5-2 5-4 5S3 12 5 9z"/></svg><?php endif; ?></div>
+<div><div class="pic"><?php if ($gal): ?><img id="pmain" src="<?= e($gal[0]) ?>" alt="<?= e($name) ?>"><?php else: ?><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 9c2-3 4-1 7-1s5-2 7 1-1 11-3 11-2-5-4-5-2 5-4 5S3 12 5 9z"/></svg><?php endif; ?></div><?php if (count($gal) > 1): ?><div class="pth"><?php foreach ($gal as $k => $g): ?><button type="button"<?= $k ? '' : ' class="on"' ?> onclick="document.getElementById('pmain').src=this.firstChild.src;document.querySelectorAll('.pth button').forEach(b=>b.classList.toggle('on',b===this))"><img src="<?= e($g) ?>" alt="" loading="lazy"></button><?php endforeach; ?></div><?php endif; ?></div>
 <div>
 <p class="note"><?= e($cat) ?></p>
 <h1><?= e($name) ?></h1>

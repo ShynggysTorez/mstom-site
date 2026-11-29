@@ -88,6 +88,7 @@ function product_public(array $p): array
         'nw' => (int)$p['is_new'],
         'h' => (int)$p['is_hit'],
         'i' => $p['img'] ?: null,
+        'g' => count($g = product_imgs($p)) > 1 ? $g : null,
         'd' => ($p['desc_ru'] || $p['desc_kz'] || $p['desc_en']) ? 1 : 0,
     ];
 }

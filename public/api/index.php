@@ -24,6 +24,25 @@ function need_admin(): void
     }
 }
 
+function load_product(int $id): ?array
+{
+    $st = db()->prepare('SELECT * FROM products WHERE id = ?');
+    $st->execute([$id]);
+    return $st->fetch() ?: null;
+}
+
+function save_imgs(int $id, array $imgs): void
+{
+    $imgs = array_slice(array_values($imgs), 0, MAX_PHOTOS);
+    db()->prepare('UPDATE products SET img = ?, imgs = ?, updated_at = ? WHERE id = ?')
+        ->execute([$imgs[0] ?? null, $imgs ? json_encode($imgs, JSON_UNESCAPED_SLASHES) : null, time(), $id]);
+}
+
+function drop_file(?string $img): void
+{
+    if ($img && str_starts_with($img, '/uploads/') && !str_contains($img, '..')) @unlink(__DIR__ . '/..' . $img);
+}
+
 function clean_str($v, int $max): ?string
 {
     if ($v === null) return null;
@@ -127,6 +146,7 @@ try {
                 foreach (['id', 'price', 'stock', 'is_new', 'is_hit', 'active', 'updated_at'] as $k) {
                     if ($r[$k] !== null) $r[$k] = (int)$r[$k];
                 }
+                $r['imgs'] = product_imgs($r);
             }
             json_out(['products' => $rows, 'cats' => cats()]);
 
@@ -169,11 +189,9 @@ try {
         case 'product_delete':
             need_admin();
             $id = (int)(body()['id'] ?? 0);
-            $st = db()->prepare('SELECT img FROM products WHERE id = ?');
-            $st->execute([$id]);
-            $img = $st->fetchColumn();
+            $p = load_product($id);
             db()->prepare('DELETE FROM products WHERE id = ?')->execute([$id]);
-            if ($img && str_starts_with($img, '/uploads/') && !str_contains($img, '..')) @unlink(__DIR__ . '/..' . $img);
+            if ($p) foreach (product_imgs($p) as $img) drop_file($img);
             json_out(['ok' => 1]);
 
         case 'upload':
@@ -190,22 +208,41 @@ try {
             $name = 'p' . $id . '_' . bin2hex(random_bytes(6)) . '.' . $ext;
             if (!move_uploaded_file($f['tmp_name'], "$dir/$name")) json_out(['error' => 'Не удалось сохранить файл'], 500);
             @chmod("$dir/$name", 0644);
-            $st = db()->prepare('SELECT img FROM products WHERE id = ?');
-            $st->execute([$id]);
-            $old = $st->fetchColumn();
-            db()->prepare('UPDATE products SET img = ?, updated_at = ? WHERE id = ?')->execute(["/uploads/$name", time(), $id]);
-            if ($old && str_starts_with($old, '/uploads/')) @unlink(__DIR__ . '/..' . $old);
-            json_out(['ok' => 1, 'img' => "/uploads/$name"]);
+            $p = load_product($id);
+            if (!$p) { @unlink("$dir/$name"); json_out(['error' => 'Товар не найден'], 404); }
+            $imgs = product_imgs($p);
+            if (count($imgs) >= MAX_PHOTOS) { @unlink("$dir/$name"); json_out(['error' => 'У товара уже ' . MAX_PHOTOS . ' фото, это максимум'], 400); }
+            $imgs[] = "/uploads/$name";
+            save_imgs($id, $imgs);
+            json_out(['ok' => 1, 'img' => $imgs[0], 'imgs' => $imgs]);
 
         case 'photo_delete':
+            // Удалить одно фото (img) или, для старой версии админки, главное
             need_admin();
             $id = (int)(body()['id'] ?? 0);
-            $st = db()->prepare('SELECT img FROM products WHERE id = ?');
-            $st->execute([$id]);
-            $img = $st->fetchColumn();
-            db()->prepare('UPDATE products SET img = NULL, updated_at = ? WHERE id = ?')->execute([time(), $id]);
-            if ($img && str_starts_with($img, '/uploads/') && !str_contains($img, '..')) @unlink(__DIR__ . '/..' . $img);
-            json_out(['ok' => 1]);
+            $p = load_product($id);
+            if (!$p) json_out(['error' => 'Товар не найден'], 404);
+            $imgs = product_imgs($p);
+            $img = (string)(body()['img'] ?? ($imgs[0] ?? ''));
+            if (!in_array($img, $imgs, true)) json_out(['error' => 'Фото не найдено'], 404);
+            $imgs = array_values(array_filter($imgs, fn($x) => $x !== $img));
+            save_imgs($id, $imgs);
+            drop_file($img);
+            json_out(['ok' => 1, 'img' => $imgs[0] ?? null, 'imgs' => $imgs]);
+
+        case 'photo_order':
+            // Новый порядок фото; первое становится главным
+            need_admin();
+            $id = (int)(body()['id'] ?? 0);
+            $p = load_product($id);
+            if (!$p) json_out(['error' => 'Товар не найден'], 404);
+            $imgs = product_imgs($p);
+            $new = body()['imgs'] ?? [];
+            if (!is_array($new)) json_out(['error' => 'Неверные данные'], 400);
+            $new = array_values(array_unique(array_filter($new, fn($x) => is_string($x) && in_array($x, $imgs, true))));
+            foreach ($imgs as $x) if (!in_array($x, $new, true)) $new[] = $x;
+            save_imgs($id, $new);
+            json_out(['ok' => 1, 'img' => $new[0] ?? null, 'imgs' => $new]);
 
         case 'import':
             // Обновление цен и остатков из прайса 1С. Строки уже разобраны в браузере.
