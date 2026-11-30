@@ -53,10 +53,23 @@ if (CSRF) {
     $('#acat').innerHTML = '<option value="">Все разделы</option>' + Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join('');
     renderList();
   }
+  let SIX = null;
   function filtered() {
-    const q = $('#aq').value.trim().toLowerCase(), c = $('#acat').value, f = $('#aflt').value;
-    return P.filter(p => (!c || p.cat === c)
-      && (!q || [p.name_ru, p.name_kz, p.name_en].join(' ').toLowerCase().includes(q))
+    const q = $('#aq').value.trim(), c = $('#acat').value, f = $('#aflt').value;
+    let base = P;
+    if (q) {
+      // Номер товара: «123» или «№123» / «#123» показывает этот товар первым
+      const m = q.match(/^[№#]?\s*(\d+)$/);
+      const byId = m ? P.filter(p => p.id === +m[1]) : [];
+      if (/^[№#]/.test(q)) base = byId;
+      else {
+        if (!SIX || SIX.src !== P) { SIX = window.MSearch ? MSearch.build(P, p => [[p.name_ru, p.name_kz, p.name_en].join(' '), '']) : null; if (SIX) SIX.src = P; }
+        const r = SIX ? SIX.search(q) : null;
+        const found = r ? r.items.map(x => x.it) : P.filter(p => [p.name_ru, p.name_kz, p.name_en].join(' ').toLowerCase().includes(q.toLowerCase()));
+        base = byId.concat(found.filter(p => !byId.includes(p)));
+      }
+    }
+    return base.filter(p => (!c || p.cat === c)
       && (!f || (f === 'nophoto' && !p.img) || (f === 'nodesc' && !p.desc_ru) || (f === 'notr' && (!p.name_kz || !p.name_en))
           || (f === 'out' && p.stock <= 0) || (f === 'new' && p.is_new) || (f === 'hidden' && !p.active)));
   }
@@ -66,13 +79,14 @@ if (CSRF) {
     if (page >= pages) page = pages - 1;
     $('#acnt').textContent = `Найдено: ${r.length} из ${P.length}`;
     $('#atb').innerHTML = r.slice(page * PER, page * PER + PER).map(p => `<tr class="row${p.active ? '' : ' muted'}" data-id="${p.id}">
-      <td><span class="thumb">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : ICO}</span></td>
+      <td class="aid">${p.id}</td>
+      <td><span class="thumb">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : ICO}${(p.imgs || []).length > 1 ? `<i class="pc">${p.imgs.length}</i>` : ''}</span></td>
       <td>${esc(p.name_ru)}</td>
       <td>${esc((CATS[p.cat] || [p.cat])[0])}</td>
       <td class="r"><input class="q" data-q="price" inputmode="numeric" value="${p.price ?? ''}" aria-label="Цена"></td>
       <td class="r"><input class="q" data-q="stock" inputmode="numeric" value="${p.stock}" style="width:70px" aria-label="Остаток"></td>
       <td>${p.is_new ? '<span class="tag">Новинка</span>' : ''}${p.is_hit ? '<span class="tag">Хит</span>' : ''}${p.active ? '' : '<span class="tag">Скрыт</span>'}</td></tr>`).join('')
-      || '<tr><td colspan="6" class="note">Ничего не найдено</td></tr>';
+      || '<tr><td colspan="7" class="note">Ничего не найдено</td></tr>';
     $('#pager').innerHTML = pages > 1 ? Array.from({ length: pages }, (_, i) => `<button class="${i === page ? 'on' : ''}" data-pg="${i}">${i + 1}</button>`).join('') : '';
   }
   ['#aq', '#acat', '#aflt'].forEach(s => $(s).addEventListener('input', () => { page = 0; renderList(); }));

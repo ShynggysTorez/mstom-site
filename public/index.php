@@ -48,7 +48,7 @@ header('Content-Type: text/html; charset=utf-8');
 <header><div class="wrap">
  <div class="top">
   <a class="logo" href="#"><span style="width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none"><svg viewBox="0 0 120 112" style="width:38px;height:36px"><defs><linearGradient id="lgm" x1="0" x2="1"><stop offset="0" stop-color="#1b2f6b"/><stop offset="1" stop-color="#1e56c8"/></linearGradient></defs><path d="M4 74L36 10Q40 3 45 9L60 32L75 9Q80 3 84 10L116 74L94 74L78 42L64 62Q60 67 56 62L42 42L26 74Z" fill="url(#lgm)"/><text x="22" y="104" font-family="Montserrat" font-weight="700" font-size="30" fill="#1b2f6b">st</text><path d="M52 88C52 82 57 80 60 81C61.5 81.5 62 82 63 82C64 82 64.5 81.5 66 81C69 80 74 82 74 88C74 92 72.5 94 72 96L71 104C70.8 106 68.5 106 68 104L66 99C65.5 98 60.5 98 60 99L58 104C57.5 106 55.2 106 55 104L54 96C53.5 94 52 92 52 88Z" fill="#1e56c8"/><text x="76" y="104" font-family="Montserrat" font-weight="700" font-size="30" fill="#1b2f6b">m</text></svg></span><span>MSTOM</span></a>
-  <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Поиск: бонд, файлы K-file, клампы, Артикаин…" autocomplete="off"></div>
+  <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Поиск: бонд, файлы K-file, клампы, Артикаин…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><div class="sug" id="sug" role="listbox" hidden></div></div>
   <div class="tg" id="langs" role="group" aria-label="Язык"><button data-lang="kz">ҚАЗ</button><button data-lang="ru">РУС</button><button data-lang="en">ENG</button></div><button class="thm" id="thm" aria-label="Дневной / ночной режим"></button>
   <button class="hbtn" id="openCart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.4 11h11L21 7H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span class="t">Корзина</span> <b id="cc">0</b></button>
  </div>
@@ -149,6 +149,7 @@ header('Content-Type: text/html; charset=utf-8');
   <select id="sort" aria-label="Сортировка"><option value="pop">По популярности</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="az">По названию</option></select>
   <span class="cnt" id="cnt"></span>
  </div>
+ <p class="snote" id="snote" hidden></p>
  <div class="grid" id="grid"></div>
  <button class="more" id="more">Показать еще</button>
 </div>
@@ -185,6 +186,7 @@ header('Content-Type: text/html; charset=utf-8');
 <noscript><div class="wrap"><h2>Каталог</h2><ul><?php foreach ($rows as $p): ?><li><a href="/p/<?= (int)$p['id'] ?>"><?= e($p['name_ru']) ?></a></li><?php endforeach; ?></ul></div></noscript>
 <script>window.BOOT=<?= json_encode($boot, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
 <script src="<?= e(asset('assets/i18n.js')) ?>"></script>
+<script src="<?= e(asset('assets/search.js')) ?>"></script>
 <script src="<?= e(asset('assets/app.js')) ?>"></script>
 </body>
 </html>

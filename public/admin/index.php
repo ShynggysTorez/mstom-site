@@ -46,7 +46,7 @@ header('Cache-Control: no-store');
 <?php else: ?>
   <section id="t-prod">
     <div class="tool">
-      <input id="aq" type="search" placeholder="Найти товар…" aria-label="Поиск товара">
+      <input id="aq" type="search" placeholder="Найти товар по названию или номеру (№125)…" aria-label="Поиск товара">
       <select id="acat" aria-label="Раздел"></select>
       <select id="aflt" aria-label="Фильтр">
         <option value="">Все товары</option>
@@ -60,7 +60,7 @@ header('Cache-Control: no-store');
       <button class="add" id="addNew">+ Новый товар</button>
     </div>
     <p class="note" id="acnt"></p>
-    <div class="scroll"><table class="atbl"><thead><tr><th>Фото</th><th>Название</th><th>Раздел</th><th class="r">Цена, ₸</th><th class="r">Остаток</th><th>Метки</th></tr></thead><tbody id="atb"></tbody></table></div>
+    <div class="scroll"><table class="atbl"><thead><tr><th>№</th><th>Фото</th><th>Название</th><th>Раздел</th><th class="r">Цена, ₸</th><th class="r">Остаток</th><th>Метки</th></tr></thead><tbody id="atb"></tbody></table></div>
     <div class="pager" id="pager"></div>
   </section>
 
@@ -117,6 +117,7 @@ header('Cache-Control: no-store');
 </main>
 <div class="toast" id="toast"></div>
 <script>window.ADM=<?= json_encode(['csrf' => $logged ? csrf_token() : null], JSON_HEX_TAG) ?>;</script>
+<script src="<?= e(asset('assets/search.js')) ?>"></script>
 <script src="<?= e(asset('admin/admin.js')) ?>"></script>
 </body>
 </html>
